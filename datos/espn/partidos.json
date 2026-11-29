@@ -32083,18 +32083,18 @@
       "penales": null
     },
     "visitante": {
-      "id": "131554",
-      "nombre": "TBD Away",
-      "corto": "TBD Away",
-      "escudo": "",
+      "id": "2029",
+      "nombre": "Palmeiras",
+      "corto": "Palmeiras",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png",
       "goles": null,
       "penales": null
     },
     "rival": {
-      "id": "131554",
-      "nombre": "TBD Away",
-      "corto": "TBD Away",
-      "escudo": ""
+      "id": "2029",
+      "nombre": "Palmeiras",
+      "corto": "Palmeiras",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png"
     },
     "goles_boca": null,
     "goles_rival": null,
@@ -32108,7 +32108,7 @@
     "hora_a_confirmar": true,
     "competencia": "Recopa Sudamericana",
     "competencia_slug": "conmebol.recopa",
-    "instancia": "vuelta - Tied on aggregate",
+    "instancia": "vuelta",
     "temporada": 2027,
     "estado": "programado",
     "detalle": "TBD",
@@ -32116,10 +32116,10 @@
     "ciudad": "",
     "condicion": "V",
     "local": {
-      "id": "131556",
-      "nombre": "TBD Home",
-      "corto": "TBD Home",
-      "escudo": "",
+      "id": "2029",
+      "nombre": "Palmeiras",
+      "corto": "Palmeiras",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png",
       "goles": null,
       "penales": null
     },
@@ -32132,10 +32132,10 @@
       "penales": null
     },
     "rival": {
-      "id": "131556",
-      "nombre": "TBD Home",
-      "corto": "TBD Home",
-      "escudo": ""
+      "id": "2029",
+      "nombre": "Palmeiras",
+      "corto": "Palmeiras",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png"
     },
     "goles_boca": null,
     "goles_rival": null,
