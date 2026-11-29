@@ -31987,8 +31987,8 @@
     "competencia_slug": "arg.1",
     "instancia": "",
     "temporada": 2026,
-    "estado": "programado",
-    "detalle": "11/29 - 6:30 PM EST",
+    "estado": "en_juego",
+    "detalle": "6'",
     "estadio": "Alberto José Armando (La Bombonera)",
     "ciudad": "Buenos Aires",
     "condicion": "L",
@@ -31997,7 +31997,7 @@
       "nombre": "Boca Juniors",
       "corto": "Boca ",
       "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-      "goles": null,
+      "goles": 0,
       "penales": null
     },
     "visitante": {
@@ -32005,7 +32005,7 @@
       "nombre": "Gimnasia La Plata",
       "corto": "Gimnasia LP",
       "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/9.png",
-      "goles": null,
+      "goles": 0,
       "penales": null
     },
     "rival": {
@@ -32014,8 +32014,8 @@
       "corto": "Gimnasia LP",
       "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/9.png"
     },
-    "goles_boca": null,
-    "goles_rival": null,
+    "goles_boca": 0,
+    "goles_rival": 0,
     "penales_boca": null,
     "penales_rival": null,
     "resultado": null
