@@ -37,5 +37,20 @@
       }
     },
     "visto": "2026-11-25T23:02-03:00"
+  },
+  "401936657": {
+    "fecha": "2026-11-29",
+    "competencia": "Liga",
+    "rival": "Gimnasia La Plata",
+    "goles": {
+      "Enner Valencia": 1
+    },
+    "base": {
+      "Enner Valencia": {
+        "bs": "Enner Valencia",
+        "antes": 3
+      }
+    },
+    "visto": "2026-11-29T23:06-03:00"
   }
 }

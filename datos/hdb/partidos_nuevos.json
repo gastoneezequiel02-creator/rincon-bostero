@@ -252,5 +252,139 @@
       }
     ],
     "visto": "2026-11-27T14:36-03:00"
+  },
+  "401936657": {
+    "fecha": "2026-11-29",
+    "slug": "arg.1",
+    "torneo": "Torneo Clausura 2026",
+    "rival": "Gimnasia La Plata",
+    "goles": [
+      1,
+      0
+    ],
+    "res": "g",
+    "duracion": 120,
+    "jugadores": [
+      {
+        "espn": "166323",
+        "n": "Álvaro Montero",
+        "tit": true,
+        "min": 120,
+        "gol": 0
+      },
+      {
+        "espn": "400357",
+        "n": "Facundo Herrera",
+        "tit": true,
+        "min": 105,
+        "gol": 0
+      },
+      {
+        "espn": "341457",
+        "n": "Lautaro Di Lollo",
+        "tit": true,
+        "min": 120,
+        "gol": 0
+      },
+      {
+        "espn": "290542",
+        "n": "Lautaro Blanco",
+        "tit": true,
+        "min": 68,
+        "gol": 0
+      },
+      {
+        "espn": "338991",
+        "n": "Leandro Lozano",
+        "tit": true,
+        "min": 120,
+        "gol": 0
+      },
+      {
+        "espn": "153115",
+        "n": "Leandro Paredes",
+        "tit": true,
+        "min": 120,
+        "gol": 0
+      },
+      {
+        "espn": "256199",
+        "n": "Tomás Belmonte",
+        "tit": true,
+        "min": 90,
+        "gol": 0
+      },
+      {
+        "espn": "233734",
+        "n": "Santiago Ascacibar",
+        "tit": true,
+        "min": 120,
+        "gol": 0
+      },
+      {
+        "espn": "260812",
+        "n": "Miguel Merentiel",
+        "tit": true,
+        "min": 61,
+        "gol": 0
+      },
+      {
+        "espn": "141790",
+        "n": "Sebastián Villa",
+        "tit": true,
+        "min": 90,
+        "gol": 0
+      },
+      {
+        "espn": "400359",
+        "n": "Tomás Aranda",
+        "tit": true,
+        "min": 68,
+        "gol": 0
+      },
+      {
+        "espn": "252629",
+        "n": "Adam Bareiro",
+        "tit": false,
+        "min": 30,
+        "gol": 0
+      },
+      {
+        "espn": "202025",
+        "n": "Carlos Palacios",
+        "tit": false,
+        "min": 52,
+        "gol": 0
+      },
+      {
+        "espn": "259166",
+        "n": "Malcom Braida",
+        "tit": false,
+        "min": 30,
+        "gol": 0
+      },
+      {
+        "espn": "400360",
+        "n": "Leonel Flores",
+        "tit": false,
+        "min": 52,
+        "gol": 0
+      },
+      {
+        "espn": "286902",
+        "n": "Ayrton Costa",
+        "tit": false,
+        "min": 15,
+        "gol": 0
+      },
+      {
+        "espn": "171771",
+        "n": "Enner Valencia",
+        "tit": false,
+        "min": 59,
+        "gol": 1
+      }
+    ],
+    "visto": "2026-11-29T23:06-03:00"
   }
 }
