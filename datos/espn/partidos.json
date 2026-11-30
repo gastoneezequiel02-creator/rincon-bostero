@@ -32062,6 +32062,47 @@
     "resultado": null
   },
   {
+    "id": "401937487",
+    "fecha": "2026-12-06T17:00:00-03:00",
+    "hora_a_confirmar": true,
+    "competencia": "Liga Profesional",
+    "competencia_slug": "arg.1",
+    "instancia": "",
+    "temporada": 2026,
+    "estado": "programado",
+    "detalle": "TBD",
+    "estadio": "",
+    "ciudad": "",
+    "condicion": "V",
+    "local": {
+      "id": "17",
+      "nombre": "Rosario Central",
+      "corto": "Rosario Central",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
+      "goles": null,
+      "penales": null
+    },
+    "visitante": {
+      "id": "5",
+      "nombre": "Boca Juniors",
+      "corto": "Boca ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+      "goles": null,
+      "penales": null
+    },
+    "rival": {
+      "id": "17",
+      "nombre": "Rosario Central",
+      "corto": "Rosario Central",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png"
+    },
+    "goles_boca": null,
+    "goles_rival": null,
+    "penales_boca": null,
+    "penales_rival": null,
+    "resultado": null
+  },
+  {
     "id": "401936498",
     "fecha": "2027-02-17T17:00:00-03:00",
     "hora_a_confirmar": true,
