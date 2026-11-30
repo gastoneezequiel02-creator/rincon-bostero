@@ -1,20 +1,20 @@
 {
   "_fuente": "BocaStats (bocastats.com/goleadores/), con permiso. Goles en todas las competencias oficiales; asistencias y PJ solo de Liga. Copia del 18/11/2026; se actualiza sola una vez por semana.",
-  "consultado": "2026-11-29",
+  "consultado": "2026-11-30",
   "temporada": 2026,
-  "actualizado_fuente": "2026-11-28",
+  "actualizado_fuente": "2026-11-29",
   "jugadores": [
     {
       "nombre": "Miguel Merentiel",
       "posicion": "Delantero",
-      "goles": 17,
+      "goles": 18,
       "desglose": {
-        "Liga": 11,
+        "Liga": 12,
         "Libertadores": 1,
         "Sudamericana": 5
       },
       "asistencias_liga": 2,
-      "pj_liga": 29
+      "pj_liga": 30
     },
     {
       "nombre": "Santiago Ascacíbar",
@@ -30,6 +30,18 @@
       "pj_liga": 29
     },
     {
+      "nombre": "Leandro Paredes",
+      "posicion": "Mediocampista",
+      "goles": 6,
+      "desglose": {
+        "Liga": 4,
+        "Libertadores": 1,
+        "Sudamericana": 1
+      },
+      "asistencias_liga": 4,
+      "pj_liga": 28
+    },
+    {
       "nombre": "Enner Valencia",
       "posicion": "Delantero",
       "goles": 6,
@@ -41,18 +53,6 @@
       "pj_liga": 10
     },
     {
-      "nombre": "Leandro Paredes",
-      "posicion": "Mediocampista",
-      "goles": 5,
-      "desglose": {
-        "Liga": 3,
-        "Libertadores": 1,
-        "Sudamericana": 1
-      },
-      "asistencias_liga": 4,
-      "pj_liga": 27
-    },
-    {
       "nombre": "Leonel Flores",
       "posicion": "Mediocampista",
       "goles": 5,
@@ -62,7 +62,7 @@
         "Copa Argentina": 1
       },
       "asistencias_liga": 2,
-      "pj_liga": 16
+      "pj_liga": 17
     },
     {
       "nombre": "Lautaro Di Lollo",
@@ -74,7 +74,7 @@
         "Sudamericana": 1
       },
       "asistencias_liga": 1,
-      "pj_liga": 28
+      "pj_liga": 29
     },
     {
       "nombre": "Alan Velasco",
@@ -85,7 +85,7 @@
         "Copa Argentina": 1
       },
       "asistencias_liga": 1,
-      "pj_liga": 20
+      "pj_liga": 21
     },
     {
       "nombre": "Adam Bareiro",
@@ -96,7 +96,7 @@
         "Libertadores": 1
       },
       "asistencias_liga": 1,
-      "pj_liga": 11
+      "pj_liga": 12
     },
     {
       "nombre": "Milton Giménez",
@@ -117,8 +117,8 @@
         "Sudamericana": 1,
         "Copa Argentina": 1
       },
-      "asistencias_liga": 3,
-      "pj_liga": 25
+      "asistencias_liga": 4,
+      "pj_liga": 26
     },
     {
       "nombre": "Ángel Romero",
@@ -139,7 +139,7 @@
         "Copa Argentina": 1
       },
       "asistencias_liga": 8,
-      "pj_liga": 29
+      "pj_liga": 30
     },
     {
       "nombre": "Lautaro Blanco",
@@ -149,7 +149,7 @@
         "Liga": 1
       },
       "asistencias_liga": 5,
-      "pj_liga": 30
+      "pj_liga": 31
     },
     {
       "nombre": "Tomás Aranda",
@@ -159,7 +159,7 @@
         "Liga": 1
       },
       "asistencias_liga": 3,
-      "pj_liga": 22
+      "pj_liga": 23
     },
     {
       "nombre": "Milton Delgado",
@@ -169,7 +169,7 @@
         "Sudamericana": 1
       },
       "asistencias_liga": 2,
-      "pj_liga": 30
+      "pj_liga": 31
     },
     {
       "nombre": "Tomás Belmonte",
@@ -179,7 +179,7 @@
         "Liga": 1
       },
       "asistencias_liga": 1,
-      "pj_liga": 18
+      "pj_liga": 19
     },
     {
       "nombre": "Facundo Herrera",
@@ -189,7 +189,7 @@
         "Liga": 1
       },
       "asistencias_liga": 0,
-      "pj_liga": 9
+      "pj_liga": 10
     },
     {
       "nombre": "Ander Herrera",
