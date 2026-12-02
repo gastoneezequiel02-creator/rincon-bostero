@@ -32028,8 +32028,8 @@
     "competencia_slug": "arg.copa",
     "instancia": "",
     "temporada": 2026,
-    "estado": "programado",
-    "detalle": "12/2 - 6:00 PM EST",
+    "estado": "en_juego",
+    "detalle": "44'",
     "estadio": "'Estadio Único Madre de Ciudades",
     "ciudad": "Santiago del Estero",
     "condicion": "L",
@@ -32038,7 +32038,7 @@
       "nombre": "Boca Juniors",
       "corto": "Boca ",
       "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-      "goles": null,
+      "goles": 1,
       "penales": null
     },
     "visitante": {
@@ -32046,7 +32046,7 @@
       "nombre": "Platense",
       "corto": "Platense",
       "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/7764.png",
-      "goles": null,
+      "goles": 0,
       "penales": null
     },
     "rival": {
@@ -32055,8 +32055,8 @@
       "corto": "Platense",
       "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/7764.png"
     },
-    "goles_boca": null,
-    "goles_rival": null,
+    "goles_boca": 1,
+    "goles_rival": 0,
     "penales_boca": null,
     "penales_rival": null,
     "resultado": null
