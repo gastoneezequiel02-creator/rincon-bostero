@@ -1,6 +1,6 @@
 {
   "_fuente": "BocaStats (bocastats.com/historial/), con permiso. Todos los partidos, incluidos amistosos y era amateur. Copia del 18/11/2026; se actualiza sola una vez por semana.",
-  "consultado": "2026-11-25",
+  "consultado": "2026-12-02",
   "totales": {
     "pj": 5875,
     "g": 2954,
@@ -13,11 +13,11 @@
     {
       "slug": "river",
       "nombre": "RI\n River",
-      "pj": 391,
-      "g": 140,
+      "pj": 392,
+      "g": 141,
       "e": 122,
       "p": 129,
-      "dg": 37
+      "dg": 38
     },
     {
       "slug": "racing",
@@ -94,11 +94,11 @@
     {
       "slug": "gimnasia",
       "nombre": "GI\n Gimnasia",
-      "pj": 177,
-      "g": 94,
+      "pj": 178,
+      "g": 95,
       "e": 43,
       "p": 40,
-      "dg": 137
+      "dg": 138
     },
     {
       "slug": "ferro",
@@ -148,11 +148,11 @@
     {
       "slug": "banfield",
       "nombre": "BA\n Banfield",
-      "pj": 130,
-      "g": 76,
+      "pj": 131,
+      "g": 77,
       "e": 28,
       "p": 26,
-      "dg": 128
+      "dg": 131
     },
     {
       "slug": "atlanta",
@@ -434,6 +434,15 @@
       "dg": 53
     },
     {
+      "slug": "defensa",
+      "nombre": "DE\n Defensa",
+      "pj": 20,
+      "g": 12,
+      "e": 5,
+      "p": 3,
+      "dg": 17
+    },
+    {
       "slug": "cerro-porteno",
       "nombre": "CP\n Cerro Porteno",
       "pj": 20,
@@ -459,15 +468,6 @@
       "e": 5,
       "p": 5,
       "dg": 19
-    },
-    {
-      "slug": "defensa",
-      "nombre": "DE\n Defensa",
-      "pj": 19,
-      "g": 11,
-      "e": 5,
-      "p": 3,
-      "dg": 16
     },
     {
       "slug": "corinthians",
@@ -560,6 +560,15 @@
       "dg": 10
     },
     {
+      "slug": "independiente-rivadavia",
+      "nombre": "IR\n Independiente Rivadavia",
+      "pj": 13,
+      "g": 6,
+      "e": 6,
+      "p": 1,
+      "dg": 14
+    },
+    {
       "slug": "almagro",
       "nombre": "AL\n Almagro",
       "pj": 13,
@@ -621,15 +630,6 @@
       "e": 1,
       "p": 0,
       "dg": 33
-    },
-    {
-      "slug": "independiente-rivadavia",
-      "nombre": "IR\n Independiente Rivadavia",
-      "pj": 12,
-      "g": 5,
-      "e": 6,
-      "p": 1,
-      "dg": 12
     },
     {
       "slug": "patronato",
@@ -740,6 +740,15 @@
       "dg": 17
     },
     {
+      "slug": "atl-mineiro",
+      "nombre": "AM\n Atl Mineiro",
+      "pj": 10,
+      "g": 4,
+      "e": 5,
+      "p": 1,
+      "dg": 4
+    },
+    {
       "slug": "barcelona-ecu",
       "nombre": "BE\n Barcelona Ecu",
       "pj": 10,
@@ -783,15 +792,6 @@
       "e": 0,
       "p": 1,
       "dg": 16
-    },
-    {
-      "slug": "atl-mineiro",
-      "nombre": "AM\n Atl Mineiro",
-      "pj": 9,
-      "g": 3,
-      "e": 5,
-      "p": 1,
-      "dg": 2
     },
     {
       "slug": "guadalajara",
@@ -2169,6 +2169,15 @@
       "e": 0,
       "p": 0,
       "dg": 1
+    },
+    {
+      "slug": "atletico-mg",
+      "nombre": "AM\n Atletico Mg",
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "dg": 2
     }
   ]
 }
