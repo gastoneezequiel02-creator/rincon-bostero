@@ -1,8 +1,8 @@
 {
   "slug": "gimnasia",
   "nombre": "Gimnasia (LP)",
-  "importado": "2026-11-25T23:02:17-03:00",
-  "oficiales_segun_pagina": 164,
+  "importado": "2026-12-02T23:02:53-03:00",
+  "oficiales_segun_pagina": 165,
   "partidos": [
     {
       "fecha": "1916-04-30",
@@ -1591,6 +1591,15 @@
     {
       "fecha": "2024-12-01",
       "torneo": "Campeonato 2024",
+      "condicion": "L",
+      "goles_boca": 1,
+      "goles_rival": 0,
+      "resultado": "G",
+      "amistoso": false
+    },
+    {
+      "fecha": "2026-11-29",
+      "torneo": "Torneo Clausura 2026",
       "condicion": "L",
       "goles_boca": 1,
       "goles_rival": 0,

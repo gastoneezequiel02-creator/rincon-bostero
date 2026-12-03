@@ -52,5 +52,30 @@
       }
     },
     "visto": "2026-11-29T23:06-03:00"
+  },
+  "401932277": {
+    "fecha": "2026-12-02",
+    "competencia": "Copa Argentina",
+    "rival": "Platense",
+    "goles": {
+      "Sebastián Villa": 1,
+      "Alan Velasco": 1,
+      "Adam Bareiro": 1
+    },
+    "base": {
+      "Sebastián Villa": {
+        "bs": "Sebastián Villa",
+        "antes": 1
+      },
+      "Alan Velasco": {
+        "bs": "Alan Velasco",
+        "antes": 1
+      },
+      "Adam Bareiro": {
+        "bs": "Adam Bareiro",
+        "antes": 0
+      }
+    },
+    "visto": "2026-12-02T23:02-03:00"
   }
 }

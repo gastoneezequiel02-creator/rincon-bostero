@@ -9989,13 +9989,25 @@
       "corto": "Platense",
       "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/7764.png"
     },
-    "pj": 8,
-    "g": 4,
+    "pj": 9,
+    "g": 5,
     "e": 3,
     "p": 1,
-    "gf": 12,
+    "gf": 15,
     "gc": 6,
     "partidos": [
+      {
+        "id": "401932277",
+        "fecha": "2026-12-02T20:00:00-03:00",
+        "competencia": "Copa Argentina",
+        "condicion": "L",
+        "goles_boca": 3,
+        "goles_rival": 0,
+        "penales_boca": null,
+        "penales_rival": null,
+        "resultado": "G",
+        "temporada": 2026
+      },
       {
         "id": "401841505",
         "fecha": "2026-08-15T21:15:00-03:00",
