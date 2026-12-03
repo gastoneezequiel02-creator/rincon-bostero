@@ -1,58 +1,226 @@
 {
   "_fuente": "Wikidata (CC0). Jugadores con «miembro del equipo deportivo: Club Atlético Boca Juniors».",
-  "consultado": "2026-11-26T00:10:15.629993-03:00",
+  "consultado": "2026-12-03T01:37:29.708325-03:00",
   "clubes": {
-    "Q215163": {
-      "nombre": "Vélez Sarsfield",
-      "jugadores": 47
-    },
-    "Q59962": {
-      "nombre": "Belgrano",
-      "jugadores": 23
-    },
-    "Q79800": {
-      "nombre": "Selección Argentina",
-      "jugadores": 241
-    },
-    "Q2317584": {
-      "nombre": "Los Andes",
-      "jugadores": 10
-    },
-    "Q318307": {
-      "nombre": "Rosario Central",
-      "jugadores": 42
-    },
-    "Q1543": {
-      "nombre": "Milan",
-      "jugadores": 12
-    },
     "Q18640": {
       "nombre": "Gimnasia (LP)",
       "jugadores": 33
     },
-    "Q631": {
-      "nombre": "Inter",
-      "jugadores": 17
+    "Q215163": {
+      "nombre": "Vélez Sarsfield",
+      "jugadores": 47
     },
-    "Q214940": {
-      "nombre": "Estudiantes (LP)",
-      "jugadores": 61
+    "Q79800": {
+      "nombre": "Selección Argentina",
+      "jugadores": 242
     },
     "Q220621": {
       "nombre": "Argentinos Juniors",
       "jugadores": 61
     },
-    "Q327172": {
-      "nombre": "Huracán",
-      "jugadores": 55
+    "Q221882": {
+      "nombre": "Newell's",
+      "jugadores": 43
+    },
+    "Q7156": {
+      "nombre": "Fútbol Club Barcelona",
+      "jugadores": 9
+    },
+    "Q10333": {
+      "nombre": "Valencia",
+      "jugadores": 8
+    },
+    "Q631": {
+      "nombre": "Inter",
+      "jugadores": 17
+    },
+    "Q8701": {
+      "nombre": "Atlético Madrid",
+      "jugadores": 14
+    },
+    "Q318307": {
+      "nombre": "Rosario Central",
+      "jugadores": 42
+    },
+    "Q849823": {
+      "nombre": "Tigres de la UANL",
+      "jugadores": 8
     },
     "Q15799": {
       "nombre": "River Plate",
       "jugadores": 73
     },
+    "Q207373": {
+      "nombre": "Colo Colo",
+      "jugadores": 13
+    },
+    "Q853053": {
+      "nombre": "Chacarita Juniors",
+      "jugadores": 46
+    },
+    "Q214940": {
+      "nombre": "Estudiantes (LP)",
+      "jugadores": 63
+    },
+    "Q1422": {
+      "nombre": "Juventus",
+      "jugadores": 10
+    },
+    "Q35933": {
+      "nombre": "Corinthians",
+      "jugadores": 12
+    },
+    "Q646088": {
+      "nombre": "All Boys",
+      "jugadores": 15
+    },
+    "Q692646": {
+      "nombre": "Banfield",
+      "jugadores": 46
+    },
+    "Q80964": {
+      "nombre": "Sociedade Esportiva Palmeiras",
+      "jugadores": 8
+    },
+    "Q151907": {
+      "nombre": "Platense",
+      "jugadores": 29
+    },
+    "Q2052": {
+      "nombre": "ACF Fiorentina",
+      "jugadores": 11
+    },
+    "Q1022904": {
+      "nombre": "Atlanta",
+      "jugadores": 37
+    },
+    "Q80899": {
+      "nombre": "Unión",
+      "jugadores": 42
+    },
+    "Q212564": {
+      "nombre": "Selección colombiana",
+      "jugadores": 13
+    },
+    "Q327172": {
+      "nombre": "Huracán",
+      "jugadores": 55
+    },
+    "Q8780": {
+      "nombre": "Real Club Deportivo Espanyol de Barcelona",
+      "jugadores": 8
+    },
+    "Q134916": {
+      "nombre": "Selección uruguaya",
+      "jugadores": 27
+    },
+    "Q2739": {
+      "nombre": "Roma",
+      "jugadores": 15
+    },
+    "Q676899": {
+      "nombre": "Selección de Italia",
+      "jugadores": 8
+    },
+    "Q12297": {
+      "nombre": "Villarreal",
+      "jugadores": 16
+    },
+    "Q8723": {
+      "nombre": "Real Betis Balompié",
+      "jugadores": 10
+    },
+    "Q1543": {
+      "nombre": "Milan",
+      "jugadores": 12
+    },
+    "Q218282": {
+      "nombre": "San Lorenzo",
+      "jugadores": 48
+    },
+    "Q971490": {
+      "nombre": "Aldosivi",
+      "jugadores": 15
+    },
+    "Q270995": {
+      "nombre": "Clube Atlético Mineiro",
+      "jugadores": 10
+    },
+    "Q80921": {
+      "nombre": "San Martín",
+      "jugadores": 9
+    },
+    "Q80955": {
+      "nombre": "Santos",
+      "jugadores": 10
+    },
+    "Q391987": {
+      "nombre": "América de Cali",
+      "jugadores": 15
+    },
+    "Q663400": {
+      "nombre": "Deportivo Cali",
+      "jugadores": 15
+    },
+    "Q1022939": {
+      "nombre": "Talleres",
+      "jugadores": 32
+    },
+    "Q172020": {
+      "nombre": "Selección paraguaya",
+      "jugadores": 15
+    },
+    "Q499616": {
+      "nombre": "Nacional de Football",
+      "jugadores": 27
+    },
+    "Q1102935": {
+      "nombre": "Almagro",
+      "jugadores": 8
+    },
+    "Q16320": {
+      "nombre": "Peñarol",
+      "jugadores": 25
+    },
+    "Q17479": {
+      "nombre": "Flamengo",
+      "jugadores": 15
+    },
+    "Q214978": {
+      "nombre": "Independiente",
+      "jugadores": 56
+    },
+    "Q80886": {
+      "nombre": "Tigre",
+      "jugadores": 34
+    },
     "Q519966": {
       "nombre": "Sarmiento",
       "jugadores": 16
+    },
+    "Q332605": {
+      "nombre": "Atlético Nacional",
+      "jugadores": 12
+    },
+    "Q47533": {
+      "nombre": "Once Caldas",
+      "jugadores": 8
+    },
+    "Q1023532": {
+      "nombre": "Atlas de Guadalajara",
+      "jugadores": 10
+    },
+    "Q736937": {
+      "nombre": "Pachuca",
+      "jugadores": 9
+    },
+    "Q59962": {
+      "nombre": "Belgrano",
+      "jugadores": 23
+    },
+    "Q2317584": {
+      "nombre": "Los Andes",
+      "jugadores": 10
     },
     "Q10308": {
       "nombre": "Zaragoza",
@@ -62,37 +230,13 @@
       "nombre": "América",
       "jugadores": 15
     },
-    "Q663400": {
-      "nombre": "Deportivo Cali",
-      "jugadores": 15
-    },
-    "Q80899": {
-      "nombre": "Unión",
-      "jugadores": 42
-    },
-    "Q1022939": {
-      "nombre": "Talleres",
-      "jugadores": 32
-    },
-    "Q692646": {
-      "nombre": "Banfield",
-      "jugadores": 46
-    },
     "Q1074980": {
       "nombre": "Olimpo",
       "jugadores": 16
     },
-    "Q151907": {
-      "nombre": "Platense",
-      "jugadores": 29
-    },
     "Q324589": {
       "nombre": "Lanús",
       "jugadores": 36
-    },
-    "Q853053": {
-      "nombre": "Chacarita Juniors",
-      "jugadores": 46
     },
     "Q1022923": {
       "nombre": "Gimnasia y Esgrima (Jujuy)",
@@ -106,10 +250,6 @@
       "nombre": "U. Católica (Chile)",
       "jugadores": 16
     },
-    "Q214978": {
-      "nombre": "Independiente",
-      "jugadores": 56
-    },
     "Q744555": {
       "nombre": "Nueva Chicago",
       "jugadores": 16
@@ -118,73 +258,65 @@
       "nombre": "Colón",
       "jugadores": 30
     },
-    "Q17479": {
-      "nombre": "Flamengo",
-      "jugadores": 15
-    },
-    "Q270995": {
-      "nombre": "Clube Atlético Mineiro",
-      "jugadores": 10
-    },
-    "Q80955": {
-      "nombre": "Santos",
-      "jugadores": 10
-    },
     "Q83459": {
       "nombre": "Selección brasileña",
       "jugadores": 12
     },
-    "Q391987": {
-      "nombre": "América de Cali",
-      "jugadores": 15
+    "Q80958": {
+      "nombre": "Botafogo de Futebol e Regatas",
+      "jugadores": 10
     },
-    "Q75729": {
-      "nombre": "Sporting Clube de Portugal",
-      "jugadores": 9
+    "Q38568": {
+      "nombre": "São Paulo",
+      "jugadores": 12
     },
-    "Q1424072": {
-      "nombre": "Independiente Santa Fe",
-      "jugadores": 18
+    "Q845859": {
+      "nombre": "de Futbol Cruz Azul",
+      "jugadores": 11
     },
-    "Q212564": {
-      "nombre": "Selección colombiana",
-      "jugadores": 13
+    "Q604589": {
+      "nombre": "Olimpia",
+      "jugadores": 10
     },
-    "Q221882": {
-      "nombre": "Newell's",
-      "jugadores": 43
-    },
-    "Q8701": {
-      "nombre": "Atlético Madrid",
-      "jugadores": 14
-    },
-    "Q207373": {
-      "nombre": "Colo Colo",
-      "jugadores": 13
-    },
-    "Q134916": {
-      "nombre": "Selección uruguaya",
-      "jugadores": 27
-    },
-    "Q499616": {
-      "nombre": "Nacional de Football",
-      "jugadores": 27
-    },
-    "Q12297": {
-      "nombre": "Villarreal",
-      "jugadores": 16
+    "Q5014111": {
+      "nombre": "de Regatas Vasco da Gama",
+      "jugadores": 11
     },
     "Q2798": {
       "nombre": "Udinese Calcio",
       "jugadores": 9
     },
-    "Q16320": {
-      "nombre": "Peñarol",
-      "jugadores": 25
+    "Q75729": {
+      "nombre": "Sporting Clube de Portugal",
+      "jugadores": 9
     },
-    "Q1022904": {
-      "nombre": "Atlanta",
-      "jugadores": 37
+    "Q80882": {
+      "nombre": "Godoy Cruz Antonio Tomba",
+      "jugadores": 10
+    },
+    "Q332524": {
+      "nombre": "Junior de Barranquilla",
+      "jugadores": 10
+    },
+    "Q914086": {
+      "nombre": "Cerro Porteño",
+      "jugadores": 10
+    },
+    "Q1424072": {
+      "nombre": "Independiente Santa Fe",
+      "jugadores": 18
+    },
+    "Q212166": {
+      "nombre": "selección de fútbol del Perú",
+      "jugadores": 9
+    },
+    "Q221695": {
+      "nombre": "Grêmio Foot-Ball Porto Alegrense",
+      "jugadores": 10
+    },
+    "Q19066": {
+      "nombre": "Universitario de Deportes",
+      "jugadores": 9
     },
     "Q670186": {
       "nombre": "Deportivo Toluca",
@@ -194,125 +326,21 @@
       "nombre": "Ferro",
       "jugadores": 36
     },
-    "Q212166": {
-      "nombre": "selección de fútbol del Perú",
-      "jugadores": 9
-    },
-    "Q332605": {
-      "nombre": "Atlético Nacional",
-      "jugadores": 12
-    },
-    "Q5014111": {
-      "nombre": "de Regatas Vasco da Gama",
-      "jugadores": 11
-    },
-    "Q80964": {
-      "nombre": "Sociedade Esportiva Palmeiras",
-      "jugadores": 8
-    },
-    "Q172020": {
-      "nombre": "Selección paraguaya",
-      "jugadores": 15
-    },
-    "Q604589": {
-      "nombre": "Olimpia",
-      "jugadores": 10
-    },
-    "Q218282": {
-      "nombre": "San Lorenzo",
-      "jugadores": 48
-    },
-    "Q221695": {
-      "nombre": "Grêmio Foot-Ball Porto Alegrense",
-      "jugadores": 10
-    },
-    "Q646088": {
-      "nombre": "All Boys",
-      "jugadores": 15
-    },
-    "Q38568": {
-      "nombre": "São Paulo",
-      "jugadores": 12
-    },
     "Q249612": {
       "nombre": "Sport Emelec",
       "jugadores": 12
     },
-    "Q7156": {
-      "nombre": "Fútbol Club Barcelona",
-      "jugadores": 9
-    },
-    "Q10333": {
-      "nombre": "Valencia",
+    "Q2454482": {
+      "nombre": "Sportivo Independiente Rivadavia",
       "jugadores": 8
     },
-    "Q849823": {
-      "nombre": "Tigres de la UANL",
-      "jugadores": 8
-    },
-    "Q1422": {
-      "nombre": "Juventus",
-      "jugadores": 10
-    },
-    "Q35933": {
-      "nombre": "Corinthians",
-      "jugadores": 12
-    },
-    "Q2052": {
-      "nombre": "ACF Fiorentina",
-      "jugadores": 11
-    },
-    "Q8780": {
-      "nombre": "Real Club Deportivo Espanyol de Barcelona",
-      "jugadores": 8
-    },
-    "Q2739": {
-      "nombre": "Roma",
-      "jugadores": 15
-    },
-    "Q676899": {
-      "nombre": "Selección de Italia",
-      "jugadores": 8
-    },
-    "Q8723": {
-      "nombre": "Real Betis Balompié",
-      "jugadores": 10
-    },
-    "Q971490": {
-      "nombre": "Aldosivi",
-      "jugadores": 15
-    },
-    "Q80921": {
-      "nombre": "San Martín (San Juan)",
-      "jugadores": 9
-    },
-    "Q80886": {
-      "nombre": "Tigre",
-      "jugadores": 34
-    },
-    "Q80958": {
-      "nombre": "Botafogo de Futebol e Regatas",
+    "Q757470": {
+      "nombre": "Atlético Tucumán",
       "jugadores": 10
     },
     "Q1280895": {
       "nombre": "Necaxa",
       "jugadores": 9
-    },
-    "Q914086": {
-      "nombre": "Cerro Porteño",
-      "jugadores": 10
-    },
-    "Q736937": {
-      "nombre": "Pachuca",
-      "jugadores": 9
-    },
-    "Q1023532": {
-      "nombre": "Atlas de Guadalajara",
-      "jugadores": 10
-    },
-    "Q845859": {
-      "nombre": "de Futbol Cruz Azul",
-      "jugadores": 11
     },
     "Q185163": {
       "nombre": "OGC Niza",
@@ -322,40 +350,12 @@
       "nombre": "Universidad de Chile",
       "jugadores": 11
     },
-    "Q47533": {
-      "nombre": "Once Caldas",
-      "jugadores": 8
-    },
-    "Q1102935": {
-      "nombre": "Almagro",
-      "jugadores": 8
-    },
-    "Q757470": {
-      "nombre": "Atlético Tucumán",
-      "jugadores": 10
-    },
-    "Q332524": {
-      "nombre": "Junior de Barranquilla",
-      "jugadores": 10
-    },
-    "Q2454482": {
-      "nombre": "Sportivo Independiente Rivadavia",
-      "jugadores": 8
-    },
     "Q1191661": {
       "nombre": "Español",
       "jugadores": 14
     },
-    "Q19066": {
-      "nombre": "Universitario de Deportes",
-      "jugadores": 9
-    },
     "Q162923": {
       "nombre": "Tiro Federal",
-      "jugadores": 10
-    },
-    "Q80882": {
-      "nombre": "Godoy Cruz Antonio Tomba",
       "jugadores": 10
     },
     "Q1102931": {
@@ -4378,6 +4378,12 @@
       ]
     ],
     [
+      "Mateo Pellegrino",
+      [
+        "Q214940"
+      ]
+    ],
+    [
       "Matías Arce",
       []
     ],
@@ -5654,6 +5660,13 @@
     [
       "Róbert Waltner",
       []
+    ],
+    [
+      "Santiago Ascacíbar",
+      [
+        "Q214940",
+        "Q79800"
+      ]
     ],
     [
       "Santiago Ramos Mingo",

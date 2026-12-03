@@ -1,8 +1,8 @@
 {
   "slug": "defensa",
   "nombre": "Defensa y Justicia",
-  "importado": "2026-11-26T00:07:38-03:00",
-  "oficiales_segun_pagina": 19,
+  "importado": "2026-12-03T01:36:10-03:00",
+  "oficiales_segun_pagina": 20,
   "partidos": [
     {
       "fecha": "2014-10-26",
@@ -171,6 +171,15 @@
       "torneo": "Torneo Apertura 2026",
       "condicion": "V",
       "goles_boca": 4,
+      "goles_rival": 0,
+      "resultado": "G",
+      "amistoso": false
+    },
+    {
+      "fecha": "2026-11-07",
+      "torneo": "Torneo Clausura 2026",
+      "condicion": "L",
+      "goles_boca": 1,
       "goles_rival": 0,
       "resultado": "G",
       "amistoso": false
