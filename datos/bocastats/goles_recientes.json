@@ -1,23 +1,4 @@
 {
-  "401913961": {
-    "fecha": "2026-11-21",
-    "competencia": "Sudamericana",
-    "rival": "Atlético-MG",
-    "goles": {
-      "Santiago Ascacibar": 1,
-      "Miguel Merentiel": 1
-    },
-    "base": {
-      "Santiago Ascacibar": {
-        "bs": "Santiago Ascacíbar",
-        "antes": 2
-      },
-      "Miguel Merentiel": {
-        "bs": "Miguel Merentiel",
-        "antes": 4
-      }
-    }
-  },
   "401933757": {
     "fecha": "2026-11-25",
     "competencia": "Liga",
