@@ -1,8 +1,8 @@
 {
   "_fuente": "BocaStats (bocastats.com/goleadores/), con permiso. Goles en todas las competencias oficiales; asistencias y PJ solo de Liga. Copia del 18/11/2026; se actualiza sola una vez por semana.",
-  "consultado": "2026-12-05",
+  "consultado": "2026-12-06",
   "temporada": 2026,
-  "actualizado_fuente": "2026-12-04",
+  "actualizado_fuente": "2026-12-05",
   "jugadores": [
     {
       "nombre": "Miguel Merentiel",
@@ -53,6 +53,17 @@
       "pj_liga": 29
     },
     {
+      "nombre": "Alan Velasco",
+      "posicion": "Mediocampista",
+      "goles": 6,
+      "desglose": {
+        "Liga": 4,
+        "Copa Argentina": 2
+      },
+      "asistencias_liga": 1,
+      "pj_liga": 21
+    },
+    {
       "nombre": "Leonel Flores",
       "posicion": "Mediocampista",
       "goles": 5,
@@ -77,23 +88,13 @@
       "pj_liga": 30
     },
     {
-      "nombre": "Alan Velasco",
-      "posicion": "Mediocampista",
-      "goles": 5,
-      "desglose": {
-        "Liga": 4,
-        "Copa Argentina": 1
-      },
-      "asistencias_liga": 1,
-      "pj_liga": 21
-    },
-    {
       "nombre": "Adam Bareiro",
       "posicion": "Delantero",
-      "goles": 4,
+      "goles": 5,
       "desglose": {
         "Liga": 3,
-        "Libertadores": 1
+        "Libertadores": 1,
+        "Copa Argentina": 1
       },
       "asistencias_liga": 1,
       "pj_liga": 13
@@ -107,6 +108,17 @@
       },
       "asistencias_liga": 0,
       "pj_liga": 9
+    },
+    {
+      "nombre": "Sebastián Villa",
+      "posicion": "Mediocampista",
+      "goles": 3,
+      "desglose": {
+        "Sudamericana": 1,
+        "Copa Argentina": 2
+      },
+      "asistencias_liga": 8,
+      "pj_liga": 31
     },
     {
       "nombre": "Leandro Lozano",
@@ -129,17 +141,6 @@
       },
       "asistencias_liga": 0,
       "pj_liga": 15
-    },
-    {
-      "nombre": "Sebastián Villa",
-      "posicion": "Mediocampista",
-      "goles": 2,
-      "desglose": {
-        "Sudamericana": 1,
-        "Copa Argentina": 1
-      },
-      "asistencias_liga": 8,
-      "pj_liga": 31
     },
     {
       "nombre": "Lautaro Blanco",
