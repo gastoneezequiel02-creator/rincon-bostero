@@ -1,0 +1,38 @@
+{
+  "id": "0c34944df644",
+  "titulo": "¡Boca campeón de la Copa Hermes Desio!",
+  "bajada": "El Xeneize se alzó con el trofeo tras una actuación destacada en el torneo.",
+  "cuerpo": [
+    "¡Hay festejo en el Mundo Boca! Nuestros pibes se consagraron campeones de la Copa Hermes Desio, demostrando una vez más el trabajo que se viene haciendo en las categorías formativas.",
+    "El equipo mostró un nivel de juego sólido durante toda la competencia, logrando imponerse ante sus rivales para quedarse con el título.",
+    "Es una alegría enorme ver cómo los chicos defienden nuestra camiseta con tanta pasión y compromiso. ¡Felicitaciones a todo el plantel y al cuerpo técnico por este logro!"
+  ],
+  "categoria": "Juveniles",
+  "estado": "confirmado",
+  "etiquetas": [
+    "Boca Juniors",
+    "Juveniles",
+    "Copa Hermes Desio",
+    "Campeón"
+  ],
+  "protagonistas": [
+    "Hermes Desio"
+  ],
+  "fuentes": [
+    {
+      "nombre": "617 News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV09tMDlZbmVUZUZsX1hWMXY0VUNQMjZkUGJUM2twWHdTX0xFTHVsR1VoeGtxNkcyR252em1LamxCR1N3RFloNlpxbWNmRTEyUExIZHpKU1I1MzhFYm84WEdLcWVNMEd4emtPbWtLN2xFQWpMdzdxSENOQXVzRnk0c1l5dEVoeEM5MVliY2RvZw?oc=5",
+      "titular": "La Asociación Deportiva Boca Juniors vivió una jornada histórica: reconocimiento municipal y un torneo nacional con 80 equipos"
+    },
+    {
+      "nombre": "Diario Xeneize",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yeUhiOVlHYXc4eTNHWE5nYkVwSHlyRGRWMGxwd0JxYmtITmdXWXRIOTJNWUNuQ05SMzVlS3JpbEZXOHNQemg0aV9jQ2h1RFItUGdCOWQzNy12djZmWUROVl8zMnpNbU4wUThiMWRmUU4yd1BPdmc?oc=5",
+      "titular": "¡Boca campeón de la Copa Hermes Desio!"
+    }
+  ],
+  "origen": "rss",
+  "fecha": "2026-12-06T11:34:07-03:00",
+  "slug": "boca-campeon-de-la-copa-hermes-desio",
+  "imagen": "img/banco/90ea94f8.jpg",
+  "imagen_credito": "Foto: archivo del Rincón Bostero"
+}
