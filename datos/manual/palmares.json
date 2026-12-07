@@ -1,7 +1,8 @@
 {
  "_instrucciones": "Títulos oficiales de Boca. Cuando gane uno nuevo, agregalo en su categoría con el mismo formato (nombre y año) y actualizá 'consultado'. La web los cuenta sola y marca la campaña como Campeón.",
- "fuente": "442 (Perfil), 8/11/2026, contrastado con El Gráfico",
- "consultado": "2026-11-18",
+ "fuente": "442 (Perfil), 2/12/2026, contrastado con El Gráfico y el resultado de ESPN",
+ "consultado": "2026-12-07",
+ "ultimo": "Copa Argentina 2026",
  "categorias": [
   {
    "nombre": "Campeonatos argentinos",
@@ -62,7 +63,8 @@
     "Copa Diego Armando Maradona 2020/21",
     "Copa Argentina 2021",
     "Copa de la Liga Profesional 2022",
-    "Supercopa Argentina 2022"
+    "Supercopa Argentina 2022",
+    "Copa Argentina 2026"
    ]
   },
   {
