@@ -32069,8 +32069,8 @@
     "competencia_slug": "arg.1",
     "instancia": "",
     "temporada": 2026,
-    "estado": "programado",
-    "detalle": "12/6 - 8:00 PM EST",
+    "estado": "en_juego",
+    "detalle": "30'",
     "estadio": "Gigante de Arroyito",
     "ciudad": "Rosario",
     "condicion": "V",
@@ -32079,7 +32079,7 @@
       "nombre": "Rosario Central",
       "corto": "Rosario Central",
       "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
-      "goles": null,
+      "goles": 1,
       "penales": null
     },
     "visitante": {
@@ -32087,7 +32087,7 @@
       "nombre": "Boca Juniors",
       "corto": "Boca ",
       "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-      "goles": null,
+      "goles": 0,
       "penales": null
     },
     "rival": {
@@ -32096,8 +32096,8 @@
       "corto": "Rosario Central",
       "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png"
     },
-    "goles_boca": null,
-    "goles_rival": null,
+    "goles_boca": 0,
+    "goles_rival": 1,
     "penales_boca": null,
     "penales_rival": null,
     "resultado": null
