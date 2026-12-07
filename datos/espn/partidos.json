@@ -32069,8 +32069,8 @@
     "competencia_slug": "arg.1",
     "instancia": "",
     "temporada": 2026,
-    "estado": "en_juego",
-    "detalle": "72'",
+    "estado": "finalizado",
+    "detalle": "FT",
     "estadio": "Gigante de Arroyito",
     "ciudad": "Rosario",
     "condicion": "V",
@@ -32100,7 +32100,7 @@
     "goles_rival": 2,
     "penales_boca": null,
     "penales_rival": null,
-    "resultado": null
+    "resultado": "P"
   },
   {
     "id": "401936498",

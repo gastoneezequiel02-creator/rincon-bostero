@@ -6446,13 +6446,25 @@
       "corto": "Rosario Central",
       "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png"
     },
-    "pj": 22,
+    "pj": 23,
     "g": 7,
     "e": 9,
-    "p": 6,
+    "p": 7,
     "gf": 24,
-    "gc": 21,
+    "gc": 23,
     "partidos": [
+      {
+        "id": "401937487",
+        "fecha": "2026-12-06T22:00:00-03:00",
+        "competencia": "Liga Profesional",
+        "condicion": "V",
+        "goles_boca": 0,
+        "goles_rival": 2,
+        "penales_boca": null,
+        "penales_rival": null,
+        "resultado": "P",
+        "temporada": 2026
+      },
       {
         "id": "729104",
         "fecha": "2025-09-14T17:30:00-03:00",
