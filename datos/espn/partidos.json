@@ -32070,7 +32070,7 @@
     "instancia": "",
     "temporada": 2026,
     "estado": "en_juego",
-    "detalle": "30'",
+    "detalle": "72'",
     "estadio": "Gigante de Arroyito",
     "ciudad": "Rosario",
     "condicion": "V",
@@ -32079,7 +32079,7 @@
       "nombre": "Rosario Central",
       "corto": "Rosario Central",
       "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
-      "goles": 1,
+      "goles": 2,
       "penales": null
     },
     "visitante": {
@@ -32097,7 +32097,7 @@
       "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png"
     },
     "goles_boca": 0,
-    "goles_rival": 1,
+    "goles_rival": 2,
     "penales_boca": null,
     "penales_rival": null,
     "resultado": null
