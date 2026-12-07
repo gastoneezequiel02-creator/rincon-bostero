@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T00:45-03:00",
+  "actualizado": "2026-12-07T02:11-03:00",
   "jugadores": [
     {
       "nombre": "Javier García",
@@ -390,7 +390,7 @@
     },
     {
       "nombre": "Silvio Miguel Ventos",
-      "numero": "",
+      "numero": "45",
       "posicion": "Forward",
       "pos_abrev": "F",
       "edad": null,
@@ -399,7 +399,7 @@
     },
     {
       "nombre": "Juan Augusto Pussetto Schramm",
-      "numero": "",
+      "numero": "52",
       "posicion": "Forward",
       "pos_abrev": "F",
       "edad": null,
