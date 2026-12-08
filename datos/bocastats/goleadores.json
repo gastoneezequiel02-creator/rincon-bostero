@@ -1,6 +1,6 @@
 {
   "_fuente": "BocaStats (bocastats.com/goleadores/), con permiso. Goles en todas las competencias oficiales; asistencias y PJ solo de Liga. Copia del 18/11/2026; se actualiza sola una vez por semana.",
-  "consultado": "2026-12-07",
+  "consultado": "2026-12-08",
   "temporada": 2026,
   "actualizado_fuente": "2026-12-07",
   "jugadores": [
@@ -14,7 +14,7 @@
         "Sudamericana": 5
       },
       "asistencias_liga": 2,
-      "pj_liga": 31
+      "pj_liga": 32
     },
     {
       "nombre": "Santiago Ascacíbar",
@@ -27,7 +27,7 @@
         "Copa Argentina": 1
       },
       "asistencias_liga": 2,
-      "pj_liga": 30
+      "pj_liga": 31
     },
     {
       "nombre": "Enner Valencia",
@@ -38,7 +38,7 @@
         "Copa Argentina": 3
       },
       "asistencias_liga": 2,
-      "pj_liga": 11
+      "pj_liga": 12
     },
     {
       "nombre": "Leandro Paredes",
@@ -50,7 +50,7 @@
         "Sudamericana": 1
       },
       "asistencias_liga": 4,
-      "pj_liga": 29
+      "pj_liga": 30
     },
     {
       "nombre": "Alan Velasco",
@@ -61,7 +61,7 @@
         "Copa Argentina": 2
       },
       "asistencias_liga": 1,
-      "pj_liga": 21
+      "pj_liga": 22
     },
     {
       "nombre": "Leonel Flores",
@@ -85,7 +85,7 @@
         "Sudamericana": 1
       },
       "asistencias_liga": 1,
-      "pj_liga": 30
+      "pj_liga": 31
     },
     {
       "nombre": "Adam Bareiro",
@@ -97,7 +97,7 @@
         "Copa Argentina": 1
       },
       "asistencias_liga": 1,
-      "pj_liga": 13
+      "pj_liga": 14
     },
     {
       "nombre": "Milton Giménez",
@@ -118,7 +118,7 @@
         "Copa Argentina": 2
       },
       "asistencias_liga": 8,
-      "pj_liga": 31
+      "pj_liga": 32
     },
     {
       "nombre": "Leandro Lozano",
@@ -130,7 +130,7 @@
         "Copa Argentina": 1
       },
       "asistencias_liga": 4,
-      "pj_liga": 27
+      "pj_liga": 28
     },
     {
       "nombre": "Ángel Romero",
@@ -160,7 +160,7 @@
         "Liga": 1
       },
       "asistencias_liga": 3,
-      "pj_liga": 24
+      "pj_liga": 25
     },
     {
       "nombre": "Milton Delgado",
@@ -170,7 +170,7 @@
         "Sudamericana": 1
       },
       "asistencias_liga": 2,
-      "pj_liga": 31
+      "pj_liga": 32
     },
     {
       "nombre": "Tomás Belmonte",
@@ -190,7 +190,7 @@
         "Liga": 1
       },
       "asistencias_liga": 0,
-      "pj_liga": 11
+      "pj_liga": 12
     },
     {
       "nombre": "Ander Herrera",
