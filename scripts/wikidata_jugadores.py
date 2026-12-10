@@ -24,7 +24,18 @@ CONSULTA = """SELECT ?p ?pLabel (GROUP_CONCAT(DISTINCT STRAFTER(STR(?c), "entity
   OPTIONAL { ?p p:P54 ?sc . ?sc ps:P54 ?c . ?sc wikibase:rank ?rc . FILTER(?rc != wikibase:DeprecatedRank) }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
 } GROUP BY ?p ?pLabel""" % BOCA
-VERSION = 2  # al cambiar la consulta, se vuelve a bajar sin esperar la semana
+VERSION = 3  # al cambiar la consulta, se vuelve a bajar sin esperar la semana
+
+# A muchos jugadores Wikidata no les tiene cargado Boca (Benedetto, Fabra, Merentiel...). A los de la base de
+# Historia de Boca que no vinieron en la consulta de arriba se los busca por fecha de nacimiento y apellido.
+CONSULTA_FECHAS = """SELECT ?p (GROUP_CONCAT(DISTINCT ?lab; separator="|") AS ?labs) ?d
+  (GROUP_CONCAT(DISTINCT STRAFTER(STR(?c), "entity/"); separator="|") AS ?clubes) WHERE {
+  VALUES ?d { %s }
+  ?p wdt:P569 ?d . ?p p:P106/ps:P106 wd:Q937857 .
+  ?p rdfs:label ?lab . FILTER(LANG(?lab) IN ("es", "en"))
+  OPTIONAL { ?p p:P54 ?s . ?s ps:P54 ?c . ?s wikibase:rank ?r . FILTER(?r != wikibase:DeprecatedRank) }
+} GROUP BY ?p ?d"""
+FECHAS_POR_CONSULTA = 50
 
 
 def _ua() -> str:
@@ -58,6 +69,70 @@ def nombre_corto(etiqueta: str) -> str:
     return arreglos.get(t, t)
 
 
+def _palabras(texto: str) -> set[str]:
+    from comun import normalizar
+    return {x for x in re.sub(r"[^a-z ]", " ", normalizar(texto or "")).split() if len(x) > 2}
+
+
+def _sparql(consulta: str) -> list[dict]:
+    url = "https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(consulta)
+    datos = json.loads(http_get(url, intentos=2, timeout=90, headers={
+        "User-Agent": _ua(), "Accept": "application/sparql-results+json"}).decode("utf-8"))
+    return datos.get("results", {}).get("bindings", [])
+
+
+def faltantes_de_historia(nombres_wikidata: list[str]) -> list[tuple[str, list[str]]]:
+    """Jugadores de Historia de Boca que la consulta principal no trajo, buscados en Wikidata por fecha de
+    nacimiento + apellido. Devuelve [nombre en Wikidata, [clubes]]."""
+    import time
+    try:
+        import jugadores_hdb
+        hdb = jugadores_hdb.jugadores()
+    except Exception as e:
+        log(f"Wikidata: no pude leer la base de Historia de Boca ({e})")
+        return []
+    ya = [_palabras(n) for n in nombres_wikidata]
+    buscar: dict[str, list[tuple[set, set]]] = {}  # fecha → [(apellidos, nombres)]
+    for j in hdb.values():
+        m = re.fullmatch(r"(\d\d)/(\d\d)/(\d{4})", j.get("nac") or "")
+        ap, _, no = (j.get("an") or "").partition(",")
+        apellidos, nombres = _palabras(ap), _palabras(no)
+        if not m or not apellidos or not (j.get("pj") or 0):
+            continue
+        if any(apellidos & w and (not nombres or nombres & w) for w in ya):
+            continue  # ya está
+        buscar.setdefault(f"{m.group(3)}-{m.group(2)}-{m.group(1)}", []).append((apellidos, nombres))
+    fechas = sorted(buscar)
+    salida = []
+    for i in range(0, len(fechas), FECHAS_POR_CONSULTA):
+        tanda = fechas[i:i + FECHAS_POR_CONSULTA]
+        valores = " ".join(f'"{f}T00:00:00Z"^^xsd:dateTime' for f in tanda)
+        try:
+            filas = _sparql(CONSULTA_FECHAS % valores)
+        except Exception as e:
+            log(f"Wikidata: falló una tanda de fechas de nacimiento ({e})")
+            continue
+        por_fecha: dict[str, list] = {}
+        for b in filas:
+            por_fecha.setdefault(b["d"]["value"][:10], []).append(b)
+        for f in tanda:
+            for apellidos, nombres in buscar[f]:
+                cand = []
+                for b in por_fecha.get(f, []):
+                    etiquetas = [x for x in b["labs"]["value"].split("|") if x]
+                    buena = next((x for x in etiquetas if apellidos & _palabras(x)), None)
+                    if buena:
+                        cand.append((buena, b))
+                if len(cand) == 1:
+                    nombre, b = cand[0]
+                    clubes = [c for c in (b.get("clubes") or {}).get("value", "").split("|") if c and c != BOCA]
+                    salida.append([nombre, sorted(set(clubes))])
+        time.sleep(1)
+    log(f"Wikidata: {len(salida)} jugadores de Historia de Boca sumados por fecha de nacimiento "
+        f"(de {sum(len(v) for v in buscar.values())} que faltaban)")
+    return salida
+
+
 def actualizar(forzar: bool = False) -> bool:
     previo = leer_json(ARCHIVO, {}) or {}
     if (not forzar and previo.get("version") == VERSION
@@ -78,6 +153,9 @@ def actualizar(forzar: bool = False) -> bool:
             continue
         clubes = sorted({c for c in (b.get("clubes") or {}).get("value", "").split("|") if c and c != BOCA})
         jugadores.append([nombre, clubes])
+    vistos = {n for n, _ in jugadores}
+    jugadores += [x for x in faltantes_de_historia([n for n, _ in jugadores]) if x[0] not in vistos]
+    for _, clubes in jugadores:
         for c in clubes:
             cuenta[c] = cuenta.get(c, 0) + 1
     if len(jugadores) < max(300, int(len(previo.get("jugadores") or []) * 0.9)):  # algo salió mal: no piso una copia buena
