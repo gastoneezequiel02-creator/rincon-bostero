@@ -16,11 +16,15 @@ BOCA = "Q170703"
 DIAS = 7
 MIN_JUGADORES_CLUB = 8   # clubes con menos jugadores compartidos no sirven para la grilla
 
+# Con p:/ps: entran todas las afirmaciones de "miembro del equipo", no solo las de mejor rango: si un jugador tiene
+# su club actual marcado como preferido, wdt:P54 devuelve solo ese y el jugador (o sus otros clubes) quedaba afuera.
 CONSULTA = """SELECT ?p ?pLabel (GROUP_CONCAT(DISTINCT STRAFTER(STR(?c), "entity/"); separator="|") AS ?clubes) WHERE {
-  ?p wdt:P54 wd:%s ; wdt:P106 wd:Q937857 .
-  OPTIONAL { ?p wdt:P54 ?c }
+  ?p p:P54 ?sb . ?sb ps:P54 wd:%s . ?sb wikibase:rank ?rb . FILTER(?rb != wikibase:DeprecatedRank)
+  ?p p:P106/ps:P106 wd:Q937857 .
+  OPTIONAL { ?p p:P54 ?sc . ?sc ps:P54 ?c . ?sc wikibase:rank ?rc . FILTER(?rc != wikibase:DeprecatedRank) }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
 } GROUP BY ?p ?pLabel""" % BOCA
+VERSION = 2  # al cambiar la consulta, se vuelve a bajar sin esperar la semana
 
 
 def _ua() -> str:
@@ -56,7 +60,8 @@ def nombre_corto(etiqueta: str) -> str:
 
 def actualizar(forzar: bool = False) -> bool:
     previo = leer_json(ARCHIVO, {}) or {}
-    if not forzar and previo.get("consultado", "") > (ahora() - dt.timedelta(days=DIAS)).isoformat():
+    if (not forzar and previo.get("version") == VERSION
+            and previo.get("consultado", "") > (ahora() - dt.timedelta(days=DIAS)).isoformat()):
         return False
     url = "https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(CONSULTA)
     try:
@@ -75,7 +80,7 @@ def actualizar(forzar: bool = False) -> bool:
         jugadores.append([nombre, clubes])
         for c in clubes:
             cuenta[c] = cuenta.get(c, 0) + 1
-    if len(jugadores) < 300:  # algo salió mal: no piso una copia buena con una chica
+    if len(jugadores) < max(300, int(len(previo.get("jugadores") or []) * 0.9)):  # algo salió mal: no piso una copia buena
         log(f"Wikidata: vinieron solo {len(jugadores)} jugadores. Queda la copia anterior.")
         return False
     utiles = [c for c, n in cuenta.items() if n >= MIN_JUGADORES_CLUB]
@@ -98,7 +103,7 @@ def actualizar(forzar: bool = False) -> bool:
             continue
         clubes[q] = {"nombre": nombre_corto(et), "jugadores": cuenta[q]}
     salida = {"_fuente": "Wikidata (CC0). Jugadores con «miembro del equipo deportivo: Club Atlético Boca Juniors».",
-              "consultado": ahora().isoformat(), "clubes": clubes,
+              "consultado": ahora().isoformat(), "version": VERSION, "clubes": clubes,
               "jugadores": [[n, [c for c in cs if c in clubes]] for n, cs in sorted(jugadores)]}
     guardar_json(ARCHIVO, salida)
     log(f"Wikidata: {len(jugadores)} jugadores de Boca, {len(clubes)} clubes para la grilla")
