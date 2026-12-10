@@ -1,35 +1,43 @@
 {
   "_fuente": "Wikidata (CC0). Jugadores con «miembro del equipo deportivo: Club Atlético Boca Juniors».",
-  "consultado": "2026-12-10T18:02:40.716942-03:00",
-  "version": 2,
+  "consultado": "2026-12-10T18:10:22.592869-03:00",
+  "version": 3,
   "clubes": {
+    "Q1457": {
+      "nombre": "Unione Calcio Sampdoria",
+      "jugadores": 8
+    },
     "Q1543": {
       "nombre": "Milan",
       "jugadores": 12
     },
     "Q79800": {
       "nombre": "Selección Argentina",
-      "jugadores": 247
+      "jugadores": 254
     },
     "Q80886": {
       "nombre": "Tigre",
-      "jugadores": 35
+      "jugadores": 37
     },
     "Q18640": {
       "nombre": "Gimnasia (LP)",
-      "jugadores": 33
+      "jugadores": 38
+    },
+    "Q8749": {
+      "nombre": "Real Club Celta de Vigo",
+      "jugadores": 8
     },
     "Q910444": {
       "nombre": "Ferro",
-      "jugadores": 36
+      "jugadores": 38
     },
     "Q15799": {
       "nombre": "River Plate",
-      "jugadores": 73
+      "jugadores": 78
     },
     "Q218282": {
       "nombre": "San Lorenzo",
-      "jugadores": 48
+      "jugadores": 52
     },
     "Q692646": {
       "nombre": "Banfield",
@@ -41,23 +49,23 @@
     },
     "Q324589": {
       "nombre": "Lanús",
-      "jugadores": 37
+      "jugadores": 43
     },
     "Q1022939": {
       "nombre": "Talleres",
-      "jugadores": 33
+      "jugadores": 34
     },
     "Q853053": {
       "nombre": "Chacarita Juniors",
-      "jugadores": 46
+      "jugadores": 48
     },
     "Q10308": {
       "nombre": "Zaragoza",
-      "jugadores": 13
+      "jugadores": 14
     },
     "Q214978": {
       "nombre": "Independiente",
-      "jugadores": 56
+      "jugadores": 58
     },
     "Q631": {
       "nombre": "Inter",
@@ -73,15 +81,15 @@
     },
     "Q215163": {
       "nombre": "Vélez Sarsfield",
-      "jugadores": 47
+      "jugadores": 51
     },
     "Q220621": {
       "nombre": "Argentinos Juniors",
-      "jugadores": 62
+      "jugadores": 67
     },
     "Q332524": {
       "nombre": "Junior de Barranquilla",
-      "jugadores": 10
+      "jugadores": 12
     },
     "Q35933": {
       "nombre": "Corinthians",
@@ -89,7 +97,7 @@
     },
     "Q845859": {
       "nombre": "de Futbol Cruz Azul",
-      "jugadores": 11
+      "jugadores": 12
     },
     "Q499616": {
       "nombre": "Nacional de Football",
@@ -97,280 +105,304 @@
     },
     "Q214940": {
       "nombre": "Estudiantes (LP)",
-      "jugadores": 65
+      "jugadores": 67
     },
     "Q318307": {
       "nombre": "Rosario Central",
-      "jugadores": 44
+      "jugadores": 54
     },
     "Q327172": {
       "nombre": "Huracán",
-      "jugadores": 55
-    },
-    "Q1022904": {
-      "nombre": "Atlanta",
-      "jugadores": 37
-    },
-    "Q17479": {
-      "nombre": "Flamengo",
-      "jugadores": 15
-    },
-    "Q80958": {
-      "nombre": "Botafogo de Futebol e Regatas",
-      "jugadores": 10
-    },
-    "Q83459": {
-      "nombre": "Selección brasileña",
-      "jugadores": 12
-    },
-    "Q2739": {
-      "nombre": "Roma",
-      "jugadores": 18
-    },
-    "Q676899": {
-      "nombre": "Selección de Italia",
-      "jugadores": 9
-    },
-    "Q151907": {
-      "nombre": "Platense",
-      "jugadores": 29
-    },
-    "Q249612": {
-      "nombre": "Sport Emelec",
-      "jugadores": 13
-    },
-    "Q80897": {
-      "nombre": "Colón",
-      "jugadores": 30
-    },
-    "Q2052": {
-      "nombre": "ACF Fiorentina",
-      "jugadores": 11
-    },
-    "Q459090": {
-      "nombre": "América",
-      "jugadores": 15
-    },
-    "Q80899": {
-      "nombre": "Unión",
-      "jugadores": 42
-    },
-    "Q212564": {
-      "nombre": "Selección colombiana",
-      "jugadores": 13
-    },
-    "Q8780": {
-      "nombre": "Real Club Deportivo Espanyol de Barcelona",
-      "jugadores": 8
-    },
-    "Q10333": {
-      "nombre": "Valencia",
-      "jugadores": 8
-    },
-    "Q134916": {
-      "nombre": "Selección uruguaya",
-      "jugadores": 28
+      "jugadores": 58
     },
     "Q221882": {
       "nombre": "Newell's",
-      "jugadores": 43
+      "jugadores": 46
     },
-    "Q12297": {
-      "nombre": "Villarreal",
-      "jugadores": 16
-    },
-    "Q7156": {
-      "nombre": "Fútbol Club Barcelona",
-      "jugadores": 9
-    },
-    "Q736937": {
-      "nombre": "Pachuca",
-      "jugadores": 10
+    "Q8701": {
+      "nombre": "Atlético Madrid",
+      "jugadores": 19
     },
     "Q1074980": {
       "nombre": "Olimpo",
       "jugadores": 16
     },
-    "Q670186": {
-      "nombre": "Deportivo Toluca",
-      "jugadores": 9
-    },
-    "Q80882": {
-      "nombre": "Godoy Cruz Antonio Tomba",
-      "jugadores": 12
-    },
-    "Q16320": {
-      "nombre": "Peñarol",
-      "jugadores": 25
-    },
-    "Q75729": {
-      "nombre": "Sporting Clube de Portugal",
-      "jugadores": 9
-    },
-    "Q1022923": {
-      "nombre": "Gimnasia y Esgrima (Jujuy)",
-      "jugadores": 10
-    },
-    "Q1280895": {
-      "nombre": "Necaxa",
-      "jugadores": 9
-    },
-    "Q59962": {
-      "nombre": "Belgrano",
-      "jugadores": 23
-    },
-    "Q604589": {
-      "nombre": "Olimpia",
-      "jugadores": 10
-    },
-    "Q2454482": {
-      "nombre": "Sportivo Independiente Rivadavia",
+    "Q1102931": {
+      "nombre": "Almirante Brown",
       "jugadores": 8
-    },
-    "Q663400": {
-      "nombre": "Deportivo Cali",
-      "jugadores": 16
-    },
-    "Q1023532": {
-      "nombre": "Atlas de Guadalajara",
-      "jugadores": 11
-    },
-    "Q332605": {
-      "nombre": "Atlético Nacional",
-      "jugadores": 12
-    },
-    "Q332527": {
-      "nombre": "Deportivo Independiente Medellín",
-      "jugadores": 13
-    },
-    "Q2317584": {
-      "nombre": "Los Andes",
-      "jugadores": 10
-    },
-    "Q1191661": {
-      "nombre": "Español",
-      "jugadores": 14
     },
     "Q391987": {
       "nombre": "América de Cali",
       "jugadores": 15
     },
-    "Q47533": {
-      "nombre": "Once Caldas",
+    "Q80921": {
+      "nombre": "San Martín",
+      "jugadores": 10
+    },
+    "Q2454482": {
+      "nombre": "Sportivo Independiente Rivadavia",
       "jugadores": 9
+    },
+    "Q19066": {
+      "nombre": "Universitario de Deportes",
+      "jugadores": 12
+    },
+    "Q212166": {
+      "nombre": "selección de fútbol del Perú",
+      "jugadores": 11
+    },
+    "Q1022904": {
+      "nombre": "Atlanta",
+      "jugadores": 43
     },
     "Q427446": {
       "nombre": "U. Católica (Chile)",
       "jugadores": 17
     },
-    "Q270995": {
-      "nombre": "Clube Atlético Mineiro",
+    "Q59962": {
+      "nombre": "Belgrano",
+      "jugadores": 24
+    },
+    "Q736937": {
+      "nombre": "Pachuca",
       "jugadores": 10
     },
-    "Q80955": {
-      "nombre": "Santos",
+    "Q971490": {
+      "nombre": "Aldosivi",
+      "jugadores": 15
+    },
+    "Q10333": {
+      "nombre": "Valencia",
+      "jugadores": 8
+    },
+    "Q151907": {
+      "nombre": "Platense",
+      "jugadores": 30
+    },
+    "Q2052": {
+      "nombre": "ACF Fiorentina",
+      "jugadores": 12
+    },
+    "Q2798": {
+      "nombre": "Udinese Calcio",
       "jugadores": 10
     },
     "Q519966": {
       "nombre": "Sarmiento",
       "jugadores": 16
     },
-    "Q1102935": {
-      "nombre": "Almagro",
+    "Q1023532": {
+      "nombre": "Atlas de Guadalajara",
+      "jugadores": 11
+    },
+    "Q134916": {
+      "nombre": "Selección uruguaya",
+      "jugadores": 29
+    },
+    "Q1191661": {
+      "nombre": "Español",
+      "jugadores": 15
+    },
+    "Q212564": {
+      "nombre": "Selección colombiana",
+      "jugadores": 14
+    },
+    "Q332605": {
+      "nombre": "Atlético Nacional",
+      "jugadores": 13
+    },
+    "Q80899": {
+      "nombre": "Unión",
+      "jugadores": 44
+    },
+    "Q604581": {
+      "nombre": "Sporting Cristal",
       "jugadores": 8
+    },
+    "Q80897": {
+      "nombre": "Colón",
+      "jugadores": 30
+    },
+    "Q221695": {
+      "nombre": "Grêmio Foot-Ball Porto Alegrense",
+      "jugadores": 11
     },
     "Q8723": {
       "nombre": "Real Betis Balompié",
       "jugadores": 10
     },
-    "Q8701": {
-      "nombre": "Atlético Madrid",
-      "jugadores": 16
-    },
-    "Q971490": {
-      "nombre": "Aldosivi",
-      "jugadores": 15
-    },
-    "Q80921": {
-      "nombre": "San Martín",
-      "jugadores": 9
-    },
-    "Q172020": {
-      "nombre": "Selección paraguaya",
-      "jugadores": 15
-    },
-    "Q207373": {
-      "nombre": "Colo Colo",
-      "jugadores": 13
-    },
-    "Q12230": {
-      "nombre": "Real Murcia",
-      "jugadores": 8
-    },
-    "Q849823": {
-      "nombre": "Tigres de la UANL",
-      "jugadores": 9
-    },
     "Q1422": {
       "nombre": "Juventus",
       "jugadores": 12
     },
-    "Q80964": {
-      "nombre": "Sociedade Esportiva Palmeiras",
-      "jugadores": 8
+    "Q676899": {
+      "nombre": "Selección de Italia",
+      "jugadores": 9
+    },
+    "Q75729": {
+      "nombre": "Sporting Clube de Portugal",
+      "jugadores": 10
+    },
+    "Q207373": {
+      "nombre": "Colo Colo",
+      "jugadores": 14
+    },
+    "Q12297": {
+      "nombre": "Villarreal",
+      "jugadores": 16
+    },
+    "Q459090": {
+      "nombre": "América",
+      "jugadores": 16
+    },
+    "Q16320": {
+      "nombre": "Peñarol",
+      "jugadores": 25
+    },
+    "Q670186": {
+      "nombre": "Deportivo Toluca",
+      "jugadores": 9
+    },
+    "Q270995": {
+      "nombre": "Clube Atlético Mineiro",
+      "jugadores": 11
     },
     "Q5014111": {
       "nombre": "de Regatas Vasco da Gama",
       "jugadores": 12
     },
+    "Q80955": {
+      "nombre": "Santos",
+      "jugadores": 10
+    },
+    "Q80964": {
+      "nombre": "Sociedade Esportiva Palmeiras",
+      "jugadores": 9
+    },
+    "Q172020": {
+      "nombre": "Selección paraguaya",
+      "jugadores": 17
+    },
+    "Q604589": {
+      "nombre": "Olimpia",
+      "jugadores": 11
+    },
     "Q646088": {
       "nombre": "All Boys",
       "jugadores": 15
     },
-    "Q914086": {
-      "nombre": "Cerro Porteño",
-      "jugadores": 10
+    "Q17479": {
+      "nombre": "Flamengo",
+      "jugadores": 17
     },
-    "Q185163": {
-      "nombre": "OGC Niza",
-      "jugadores": 9
-    },
-    "Q1102931": {
-      "nombre": "Almirante Brown",
-      "jugadores": 8
-    },
-    "Q162923": {
-      "nombre": "Tiro Federal",
-      "jugadores": 10
-    },
-    "Q19066": {
-      "nombre": "Universitario de Deportes",
-      "jugadores": 10
-    },
-    "Q212166": {
-      "nombre": "selección de fútbol del Perú",
-      "jugadores": 9
-    },
-    "Q2798": {
-      "nombre": "Udinese Calcio",
-      "jugadores": 10
+    "Q1022923": {
+      "nombre": "Gimnasia y Esgrima (Jujuy)",
+      "jugadores": 11
     },
     "Q38568": {
       "nombre": "São Paulo",
       "jugadores": 12
     },
-    "Q221695": {
-      "nombre": "Grêmio Foot-Ball Porto Alegrense",
+    "Q83459": {
+      "nombre": "Selección brasileña",
+      "jugadores": 12
+    },
+    "Q663400": {
+      "nombre": "Deportivo Cali",
+      "jugadores": 17
+    },
+    "Q332527": {
+      "nombre": "Deportivo Independiente Medellín",
+      "jugadores": 14
+    },
+    "Q80845": {
+      "nombre": "Sport Club Internacional",
+      "jugadores": 8
+    },
+    "Q1421829": {
+      "nombre": "Instituto Atlético Central Córdoba",
+      "jugadores": 8
+    },
+    "Q80958": {
+      "nombre": "Botafogo de Futebol e Regatas",
       "jugadores": 10
+    },
+    "Q2739": {
+      "nombre": "Roma",
+      "jugadores": 18
+    },
+    "Q249612": {
+      "nombre": "Sport Emelec",
+      "jugadores": 16
+    },
+    "Q1280895": {
+      "nombre": "Necaxa",
+      "jugadores": 9
+    },
+    "Q162923": {
+      "nombre": "Tiro Federal",
+      "jugadores": 10
+    },
+    "Q2317584": {
+      "nombre": "Los Andes",
+      "jugadores": 10
+    },
+    "Q12230": {
+      "nombre": "Real Murcia",
+      "jugadores": 9
+    },
+    "Q849823": {
+      "nombre": "Tigres de la UANL",
+      "jugadores": 9
+    },
+    "Q1102935": {
+      "nombre": "Almagro",
+      "jugadores": 8
+    },
+    "Q185163": {
+      "nombre": "OGC Niza",
+      "jugadores": 9
     },
     "Q737753": {
       "nombre": "Universidad de Chile",
+      "jugadores": 12
+    },
+    "Q47533": {
+      "nombre": "Once Caldas",
+      "jugadores": 9
+    },
+    "Q914086": {
+      "nombre": "Cerro Porteño",
+      "jugadores": 12
+    },
+    "Q59839": {
+      "nombre": "Asociación Mutual Social y Deportiva Atlético de Rafaela",
       "jugadores": 11
+    },
+    "Q80882": {
+      "nombre": "Godoy Cruz Antonio Tomba",
+      "jugadores": 13
+    },
+    "Q8780": {
+      "nombre": "Real Club Deportivo Espanyol de Barcelona",
+      "jugadores": 9
+    },
+    "Q7156": {
+      "nombre": "Fútbol Club Barcelona",
+      "jugadores": 9
+    },
+    "Q1024338": {
+      "nombre": "Defensa y Justicia",
+      "jugadores": 8
     }
   },
   "jugadores": [
     [
       "Aaron Anselmino",
+      []
+    ],
+    [
+      "Aarón Molinas",
       []
     ],
     [
@@ -391,6 +423,12 @@
         "Q2739",
         "Q2798",
         "Q79800"
+      ]
+    ],
+    [
+      "Adam Bareiro",
+      [
+        "Q15799"
       ]
     ],
     [
@@ -420,7 +458,17 @@
       []
     ],
     [
+      "Agustín Almendra",
+      [
+        "Q80899"
+      ]
+    ],
+    [
       "Agustín Bouzat",
+      []
+    ],
+    [
+      "Agustín García Basso",
       []
     ],
     [
@@ -430,6 +478,16 @@
     [
       "Agustín Lanata",
       []
+    ],
+    [
+      "Agustín Lastra",
+      []
+    ],
+    [
+      "Agustín Martegani",
+      [
+        "Q218282"
+      ]
     ],
     [
       "Agustín Obando",
@@ -466,6 +524,16 @@
       []
     ],
     [
+      "Alan Varela",
+      []
+    ],
+    [
+      "Alan Velasco",
+      [
+        "Q214978"
+      ]
+    ],
+    [
       "Alberto Etcheverry",
       [
         "Q853053"
@@ -480,6 +548,10 @@
         "Q79800",
         "Q80899"
       ]
+    ],
+    [
+      "Alberto Lijé",
+      []
     ],
     [
       "Alberto Mario González",
@@ -545,6 +617,12 @@
       ]
     ],
     [
+      "Aldo Villagra",
+      [
+        "Q318307"
+      ]
+    ],
+    [
       "Alejandro Farías",
       [
         "Q1022904",
@@ -579,6 +657,10 @@
     ],
     [
       "Alexandre McCulloch",
+      []
+    ],
+    [
+      "Alexis Alvariño",
       []
     ],
     [
@@ -633,6 +715,12 @@
       ]
     ],
     [
+      "Alfredo González",
+      [
+        "Q17479"
+      ]
+    ],
+    [
       "Alfredo Graciani",
       [
         "Q1022904",
@@ -670,7 +758,8 @@
         "Q427446",
         "Q79800",
         "Q8701",
-        "Q8723"
+        "Q8723",
+        "Q8749"
       ]
     ],
     [
@@ -692,6 +781,12 @@
       "Alphonse Tchami",
       [
         "Q185163"
+      ]
+    ],
+    [
+      "Amadeo Colangelo",
+      [
+        "Q220621"
       ]
     ],
     [
@@ -734,7 +829,9 @@
     ],
     [
       "Andrés Cubas",
-      []
+      [
+        "Q1024338"
+      ]
     ],
     [
       "Andrés Franzoia",
@@ -802,6 +899,10 @@
       ]
     ],
     [
+      "Antonio Apud",
+      []
+    ],
+    [
       "Antonio Barijho",
       [
         "Q214978",
@@ -838,6 +939,13 @@
       ]
     ],
     [
+      "Antonio Garabal",
+      [
+        "Q8701",
+        "Q910444"
+      ]
+    ],
+    [
       "Antonio Mohamed",
       [
         "Q2052",
@@ -868,6 +976,15 @@
       ]
     ],
     [
+      "Aníbal Cibeyra",
+      [
+        "Q1022904",
+        "Q15799",
+        "Q249612",
+        "Q332524"
+      ]
+    ],
+    [
       "Aníbal Samuel Matellán",
       [
         "Q220621"
@@ -879,6 +996,12 @@
         "Q214940",
         "Q214978",
         "Q79800"
+      ]
+    ],
+    [
+      "Aníbal Troncoso",
+      [
+        "Q80886"
       ]
     ],
     [
@@ -908,6 +1031,7 @@
       [
         "Q1022923",
         "Q327172",
+        "Q59839",
         "Q80899",
         "Q80921"
       ]
@@ -927,7 +1051,8 @@
         "Q221882",
         "Q670186",
         "Q692646",
-        "Q853053"
+        "Q853053",
+        "Q8749"
       ]
     ],
     [
@@ -957,6 +1082,13 @@
       ]
     ],
     [
+      "Armando Ovide",
+      [
+        "Q1022904",
+        "Q215163"
+      ]
+    ],
+    [
       "Arturo Penney",
       []
     ],
@@ -969,7 +1101,26 @@
       ]
     ],
     [
+      "Axel Werner",
+      [
+        "Q59839",
+        "Q8701"
+      ]
+    ],
+    [
       "Ayres Morais de Albuquerque",
+      []
+    ],
+    [
+      "Ayrton Costa",
+      []
+    ],
+    [
+      "Balthazar Bernardi",
+      []
+    ],
+    [
+      "Benicio Acosta",
       []
     ],
     [
@@ -1010,6 +1161,12 @@
     ],
     [
       "Breyner Bonilla",
+      [
+        "Q604581"
+      ]
+    ],
+    [
+      "Brian Aguirre",
       []
     ],
     [
@@ -1045,8 +1202,17 @@
       [
         "Q15799",
         "Q220621",
+        "Q59839",
         "Q80886",
         "Q80897"
+      ]
+    ],
+    [
+      "Bruno Valdez",
+      [
+        "Q172020",
+        "Q459090",
+        "Q914086"
       ]
     ],
     [
@@ -1063,6 +1229,10 @@
       [
         "Q214978"
       ]
+    ],
+    [
+      "Camilo Rey Domenech",
+      []
     ],
     [
       "Carlos Adolfo Sosa",
@@ -1156,8 +1326,19 @@
       ]
     ],
     [
+      "Carlos Guerini",
+      []
+    ],
+    [
       "Carlos Gómez Sánchez",
       []
+    ],
+    [
+      "Carlos Izquierdoz",
+      [
+        "Q1022904",
+        "Q324589"
+      ]
     ],
     [
       "Carlos Mac Allister",
@@ -1178,6 +1359,12 @@
       [
         "Q80899",
         "Q853053"
+      ]
+    ],
+    [
+      "Carlos Minoian",
+      [
+        "Q18640"
       ]
     ],
     [
@@ -1209,6 +1396,18 @@
       ]
     ],
     [
+      "Carlos Palacios",
+      [
+        "Q80845"
+      ]
+    ],
+    [
+      "Carlos Poretti",
+      [
+        "Q737753"
+      ]
+    ],
+    [
       "Carlos Salguero",
       []
     ],
@@ -1222,6 +1421,7 @@
     [
       "Carlos Squeo",
       [
+        "Q1421829",
         "Q215163",
         "Q59962",
         "Q79800"
@@ -1244,6 +1444,18 @@
         "Q218282",
         "Q79800",
         "Q914086"
+      ]
+    ],
+    [
+      "Carlos Wilson",
+      [
+        "Q218282"
+      ]
+    ],
+    [
+      "Carlos Zambrano",
+      [
+        "Q212166"
       ]
     ],
     [
@@ -1306,6 +1518,10 @@
       ]
     ],
     [
+      "Cecilio Martínez",
+      []
+    ],
+    [
       "Cesáreo Onzari",
       [
         "Q327172",
@@ -1361,7 +1577,9 @@
     ],
     [
       "Christian Moreno",
-      []
+      [
+        "Q1024338"
+      ]
     ],
     [
       "Clarisa Huber",
@@ -1422,12 +1640,22 @@
       ]
     ],
     [
+      "Claudio Scalise",
+      [
+        "Q318307"
+      ]
+    ],
+    [
       "Claudio Vacca",
       [
         "Q1022904",
         "Q327172",
         "Q79800"
       ]
+    ],
+    [
+      "Claudio Zacarías",
+      []
     ],
     [
       "Clemente Rodríguez",
@@ -1438,6 +1666,10 @@
         "Q80897",
         "Q8780"
       ]
+    ],
+    [
+      "Cristian Antonio Ríos",
+      []
     ],
     [
       "Cristian Erbes",
@@ -1570,6 +1802,13 @@
       ]
     ],
     [
+      "Daniel Fagiani",
+      [
+        "Q221882",
+        "Q8701"
+      ]
+    ],
+    [
       "Daniel Tílger",
       [
         "Q1424072",
@@ -1599,6 +1838,13 @@
         "Q79800",
         "Q8701",
         "Q910444"
+      ]
+    ],
+    [
+      "Darío Benedetto",
+      [
+        "Q1022923",
+        "Q1024338"
       ]
     ],
     [
@@ -1633,6 +1879,12 @@
         "Q318307",
         "Q79800",
         "Q914086"
+      ]
+    ],
+    [
+      "David Achucarro",
+      [
+        "Q1022939"
       ]
     ],
     [
@@ -1692,6 +1944,24 @@
       ]
     ],
     [
+      "Diego Hernán González",
+      [
+        "Q318307",
+        "Q324589"
+      ]
+    ],
+    [
+      "Diego Latorre",
+      [
+        "Q1457",
+        "Q2052",
+        "Q318307",
+        "Q79800",
+        "Q845859",
+        "Q853053"
+      ]
+    ],
+    [
       "Diego Maradona",
       [
         "Q220621",
@@ -1725,6 +1995,12 @@
       "Diego Soñora",
       [
         "Q914086"
+      ]
+    ],
+    [
+      "Dino Castagno",
+      [
+        "Q1191661"
       ]
     ],
     [
@@ -1770,6 +2046,14 @@
       ]
     ],
     [
+      "Donato Penella",
+      []
+    ],
+    [
+      "Dylan Gorosito",
+      []
+    ],
+    [
       "Edgar Espíndola",
       [
         "Q1022939"
@@ -1798,11 +2082,23 @@
       []
     ],
     [
+      "Eduardo Casais",
+      [
+        "Q910444"
+      ]
+    ],
+    [
       "Eduardo Cornelio Salvio",
       [
         "Q324589",
         "Q79800",
         "Q8701"
+      ]
+    ],
+    [
+      "Eduardo Oviedo",
+      [
+        "Q10308"
       ]
     ],
     [
@@ -1814,6 +2110,12 @@
         "Q327172",
         "Q676899",
         "Q853053"
+      ]
+    ],
+    [
+      "Eduardo Texeira Lima",
+      [
+        "Q332524"
       ]
     ],
     [
@@ -1860,6 +2162,16 @@
         "Q692646",
         "Q80882",
         "Q971490"
+      ]
+    ],
+    [
+      "Emanuel Reynoso",
+      []
+    ],
+    [
+      "Emanuel Ruiz",
+      [
+        "Q318307"
       ]
     ],
     [
@@ -1930,10 +2242,19 @@
       ]
     ],
     [
+      "Emmanuel Mas",
+      [
+        "Q218282",
+        "Q79800",
+        "Q80921"
+      ]
+    ],
+    [
       "Enner Valencia",
       [
         "Q249612",
         "Q736937",
+        "Q80845",
         "Q849823"
       ]
     ],
@@ -1957,12 +2278,22 @@
       ]
     ],
     [
+      "Enrique Hrabina",
+      [
+        "Q1022904"
+      ]
+    ],
+    [
       "Enrique Martegani",
       [
         "Q214940",
         "Q646088",
         "Q853053"
       ]
+    ],
+    [
+      "Enrique Vernieres",
+      []
     ],
     [
       "Enrique Vidallé",
@@ -2000,6 +2331,7 @@
     [
       "Ernesto Cucchiaroni",
       [
+        "Q1457",
         "Q1543",
         "Q79800",
         "Q80886"
@@ -2027,6 +2359,10 @@
         "Q79800",
         "Q80899"
       ]
+    ],
+    [
+      "Eros Mancuso",
+      []
     ],
     [
       "Esteban Andrada",
@@ -2064,6 +2400,12 @@
       ]
     ],
     [
+      "Esteban Orfano",
+      [
+        "Q59839"
+      ]
+    ],
+    [
       "Esteban Pogany",
       [
         "Q1191661",
@@ -2079,9 +2421,20 @@
       ]
     ],
     [
+      "Esteban Rolón",
+      []
+    ],
+    [
       "Estefanía Piazza",
       [
         "Q318307"
+      ]
+    ],
+    [
+      "Eugenio Callá",
+      [
+        "Q19066",
+        "Q220621"
       ]
     ],
     [
@@ -2105,6 +2458,12 @@
       []
     ],
     [
+      "Ezequiel Bullaude",
+      [
+        "Q80882"
+      ]
+    ],
+    [
       "Ezequiel Cañete",
       [
         "Q80899"
@@ -2120,6 +2479,7 @@
     [
       "Ezequiel Medrán",
       [
+        "Q59839",
         "Q59962",
         "Q80921",
         "Q914086"
@@ -2127,7 +2487,9 @@
     ],
     [
       "Ezequiel Muñoz",
-      []
+      [
+        "Q1457"
+      ]
     ],
     [
       "Ezequiel Scarione",
@@ -2141,6 +2503,10 @@
     ],
     [
       "Fabio Márquez",
+      []
+    ],
+    [
+      "Fabio Talarico",
       []
     ],
     [
@@ -2177,6 +2543,7 @@
         "Q212564",
         "Q214978",
         "Q391987",
+        "Q80845",
         "Q971490"
       ]
     ],
@@ -2206,8 +2573,13 @@
       "Facundo Erpen",
       [
         "Q1022939",
-        "Q1023532"
+        "Q1023532",
+        "Q1421829"
       ]
+    ],
+    [
+      "Facundo Herrera",
+      []
     ],
     [
       "Facundo Imboden",
@@ -2225,6 +2597,7 @@
         "Q2052",
         "Q214940",
         "Q79800",
+        "Q8749",
         "Q8780"
       ]
     ],
@@ -2232,6 +2605,7 @@
       "Facundo Sava",
       [
         "Q18640",
+        "Q8749",
         "Q910444"
       ]
     ],
@@ -2285,15 +2659,26 @@
       []
     ],
     [
+      "Federico Monestés",
+      []
+    ],
+    [
       "Federico Sacchi",
       [
         "Q221882",
+        "Q604581",
         "Q79800"
       ]
     ],
     [
       "Federico Scoppa",
       []
+    ],
+    [
+      "Felipe Jorge Bibí",
+      [
+        "Q17479"
+      ]
     ],
     [
       "Felipe Mesones",
@@ -2313,7 +2698,8 @@
         "Q15799",
         "Q214978",
         "Q220621",
-        "Q79800"
+        "Q79800",
+        "Q8749"
       ]
     ],
     [
@@ -2384,6 +2770,14 @@
       ]
     ],
     [
+      "Fernando Tobio",
+      [
+        "Q215163",
+        "Q318307",
+        "Q80964"
+      ]
+    ],
+    [
       "Fernando Zuqui",
       [
         "Q80882"
@@ -2407,8 +2801,18 @@
       ]
     ],
     [
+      "Florentino Vargas",
+      []
+    ],
+    [
       "Francesco Daniel Celeste",
       []
+    ],
+    [
+      "Francisco Campana",
+      [
+        "Q853053"
+      ]
     ],
     [
       "Francisco Di Franco",
@@ -2480,6 +2884,18 @@
       ]
     ],
     [
+      "Franco Soldano",
+      []
+    ],
+    [
+      "Frank Fabra",
+      [
+        "Q212564",
+        "Q332527",
+        "Q663400"
+      ]
+    ],
+    [
       "Fredy Guarín",
       [
         "Q212564",
@@ -2499,6 +2915,10 @@
         "Q8723",
         "Q971490"
       ]
+    ],
+    [
+      "Gabriel Aranda",
+      []
     ],
     [
       "Gabriel Batistuta",
@@ -2542,6 +2962,10 @@
       [
         "Q971490"
       ]
+    ],
+    [
+      "Gabriel Vega",
+      []
     ],
     [
       "Gary Medel",
@@ -2635,6 +3059,7 @@
     [
       "Gonzalo Cabrera",
       [
+        "Q1024338",
         "Q47533",
         "Q663400",
         "Q80882"
@@ -2654,6 +3079,10 @@
       []
     ],
     [
+      "Gonzalo Gelini",
+      []
+    ],
+    [
       "Gonzalo Goñi",
       []
     ],
@@ -2663,6 +3092,10 @@
     ],
     [
       "Gonzalo Maroni",
+      []
+    ],
+    [
+      "Gonzalo Morales",
       []
     ],
     [
@@ -2703,6 +3136,7 @@
       "Guillermo Marino",
       [
         "Q221882",
+        "Q59839",
         "Q737753",
         "Q849823"
       ]
@@ -2710,6 +3144,7 @@
     [
       "Guillermo Sara",
       [
+        "Q59839",
         "Q8723"
       ]
     ],
@@ -2795,11 +3230,19 @@
       ]
     ],
     [
+      "Hernán Medina",
+      []
+    ],
+    [
       "Hernán Vigna",
       []
     ],
     [
       "Horacio Bongiovanni",
+      []
+    ],
+    [
+      "Horacio Matuszyczk",
       []
     ],
     [
@@ -2816,6 +3259,7 @@
     [
       "Hugo Curioni",
       [
+        "Q1421829",
         "Q18640",
         "Q670186"
       ]
@@ -2829,6 +3273,10 @@
       ]
     ],
     [
+      "Hugo Lacava Schell",
+      []
+    ],
+    [
       "Hugo Orlando Gatti",
       [
         "Q1022904",
@@ -2836,6 +3284,14 @@
         "Q18640",
         "Q79800",
         "Q80899"
+      ]
+    ],
+    [
+      "Hugo Perotti",
+      [
+        "Q18640",
+        "Q332605",
+        "Q79800"
       ]
     ],
     [
@@ -2863,6 +3319,10 @@
       ]
     ],
     [
+      "Humberto Daniel Gutiérrez",
+      []
+    ],
+    [
       "Humberto Taborda",
       []
     ],
@@ -2870,7 +3330,8 @@
       "Héctor Bailetti",
       [
         "Q19066",
-        "Q212166"
+        "Q212166",
+        "Q604581"
       ]
     ],
     [
@@ -2917,6 +3378,10 @@
       ]
     ],
     [
+      "Ignacio Miramón",
+      []
+    ],
+    [
       "Ignacio Ramón Peña",
       []
     ],
@@ -2935,6 +3400,10 @@
         "Q215163",
         "Q80886"
       ]
+    ],
+    [
+      "Israel Escalante",
+      []
     ],
     [
       "Ivan Ribes",
@@ -2961,6 +3430,7 @@
       "Iván Furios",
       [
         "Q1074980",
+        "Q1421829",
         "Q853053",
         "Q971490"
       ]
@@ -2970,12 +3440,28 @@
       []
     ],
     [
+      "Iván Marcone",
+      [
+        "Q324589"
+      ]
+    ],
+    [
+      "Jabes Saralegui",
+      []
+    ],
+    [
       "Jaime Sarlanga",
       [
         "Q18640",
         "Q79800",
         "Q80886",
         "Q910444"
+      ]
+    ],
+    [
+      "Jan Hurtado",
+      [
+        "Q18640"
       ]
     ],
     [
@@ -3023,6 +3509,7 @@
         "Q270995",
         "Q692646",
         "Q79800",
+        "Q80845",
         "Q8780"
       ]
     ],
@@ -3090,6 +3577,10 @@
         "Q692646",
         "Q79800"
       ]
+    ],
+    [
+      "Jonathan Mazzola",
+      []
     ],
     [
       "Jonathan Phillippe",
@@ -3176,6 +3667,13 @@
       ]
     ],
     [
+      "Jorge Hugo Fernández",
+      [
+        "Q1022904",
+        "Q15799"
+      ]
+    ],
+    [
       "Jorge Insfrán",
       []
     ],
@@ -3186,6 +3684,14 @@
         "Q79800",
         "Q80899"
       ]
+    ],
+    [
+      "Jorge Lépez",
+      []
+    ],
+    [
+      "Jorge Ribolzi",
+      []
     ],
     [
       "Jorge Rinaldi",
@@ -3297,6 +3803,10 @@
       ]
     ],
     [
+      "José Lizhterman",
+      []
+    ],
+    [
       "José Luis Brown",
       [
         "Q1191661",
@@ -3323,6 +3833,10 @@
         "Q59962",
         "Q79800"
       ]
+    ],
+    [
+      "José Luis Luna",
+      []
     ],
     [
       "José Luis Saldaño",
@@ -3377,6 +3891,12 @@
       ]
     ],
     [
+      "José María Suárez",
+      [
+        "Q59962"
+      ]
+    ],
+    [
       "José Milton Melgar",
       [
         "Q15799"
@@ -3397,9 +3917,16 @@
       ]
     ],
     [
+      "José Poi",
+      [
+        "Q318307"
+      ]
+    ],
+    [
       "José Rodrigues Neto",
       [
         "Q17479",
+        "Q80845",
         "Q80958",
         "Q83459",
         "Q910444"
@@ -3452,6 +3979,12 @@
       ]
     ],
     [
+      "Juan Amador Sánchez",
+      [
+        "Q15799"
+      ]
+    ],
+    [
       "Juan Apolonio Vairo",
       [
         "Q1422",
@@ -3464,6 +3997,10 @@
       ]
     ],
     [
+      "Juan Barinaga",
+      []
+    ],
+    [
       "Juan Carlos Colman",
       [
         "Q1022904",
@@ -3474,6 +4011,7 @@
     [
       "Juan Carlos Lorenzo",
       [
+        "Q1457",
         "Q15799",
         "Q744555",
         "Q853053",
@@ -3502,6 +4040,12 @@
       [
         "Q134916",
         "Q16320"
+      ]
+    ],
+    [
+      "Juan Edgardo Ramírez",
+      [
+        "Q220621"
       ]
     ],
     [
@@ -3669,6 +4213,7 @@
     [
       "Juan Sebastián Verón",
       [
+        "Q1457",
         "Q214940",
         "Q631",
         "Q79800"
@@ -3679,6 +4224,12 @@
       [
         "Q221882",
         "Q79800"
+      ]
+    ],
+    [
+      "Juan Sotelo",
+      [
+        "Q12230"
       ]
     ],
     [
@@ -3725,7 +4276,8 @@
     [
       "Julio César Balerio",
       [
-        "Q212166"
+        "Q212166",
+        "Q604581"
       ]
     ],
     [
@@ -3741,11 +4293,16 @@
     [
       "Julio César Toresani",
       [
+        "Q1421829",
         "Q15799",
         "Q214978",
         "Q80897",
         "Q80899"
       ]
+    ],
+    [
+      "Julio Daniel Morales",
+      []
     ],
     [
       "Julio Elías Musimessi",
@@ -3787,6 +4344,26 @@
       ]
     ],
     [
+      "Julián Bértola",
+      []
+    ],
+    [
+      "Julián Ceballos",
+      []
+    ],
+    [
+      "Julián Chicco",
+      []
+    ],
+    [
+      "Junior Alonso",
+      [
+        "Q172020",
+        "Q8749",
+        "Q914086"
+      ]
+    ],
+    [
       "Júpiter Crescio",
       [
         "Q16320"
@@ -3795,6 +4372,12 @@
     [
       "Kevin Becerra",
       []
+    ],
+    [
+      "Kevin Mac Allister",
+      [
+        "Q220621"
+      ]
     ],
     [
       "Kevin Zenón",
@@ -3821,8 +4404,18 @@
       ]
     ],
     [
+      "Lautaro Blanco",
+      []
+    ],
+    [
       "Lautaro Di Lollo",
       []
+    ],
+    [
+      "Leandro Aguirre",
+      [
+        "Q2454482"
+      ]
     ],
     [
       "Leandro Brey",
@@ -3890,6 +4483,10 @@
       []
     ],
     [
+      "Leonardo Itabel",
+      []
+    ],
+    [
       "Leonardo Luppino",
       [
         "Q249612",
@@ -3916,6 +4513,10 @@
       ]
     ],
     [
+      "Leonel Flores",
+      []
+    ],
+    [
       "Lionel Laborda",
       []
     ],
@@ -3930,6 +4531,7 @@
     [
       "Lisandro Magallán",
       [
+        "Q1024338",
         "Q18640",
         "Q318307"
       ]
@@ -3941,6 +4543,12 @@
     [
       "Lucas Arzamendia",
       []
+    ],
+    [
+      "Lucas Blondel",
+      [
+        "Q59839"
+      ]
     ],
     [
       "Lucas Castromán",
@@ -3967,7 +4575,9 @@
     ],
     [
       "Lucas Olaza",
-      []
+      [
+        "Q8749"
+      ]
     ],
     [
       "Lucas Orbán",
@@ -3977,6 +4587,10 @@
         "Q79800",
         "Q80886"
       ]
+    ],
+    [
+      "Lucas Palma",
+      []
     ],
     [
       "Lucas Pratto",
@@ -4034,6 +4648,15 @@
       [
         "Q59962",
         "Q853053"
+      ]
+    ],
+    [
+      "Luis Advíncula",
+      [
+        "Q19066",
+        "Q212166",
+        "Q221882",
+        "Q604581"
       ]
     ],
     [
@@ -4151,6 +4774,7 @@
         "Q1022923",
         "Q221882",
         "Q249612",
+        "Q604581",
         "Q80958"
       ]
     ],
@@ -4190,6 +4814,12 @@
       ]
     ],
     [
+      "Luis Ramón Abdeneve",
+      [
+        "Q80899"
+      ]
+    ],
+    [
       "Luis Vaccaro",
       [
         "Q218282",
@@ -4202,8 +4832,15 @@
       [
         "Q17479",
         "Q270995",
+        "Q80845",
         "Q80955",
         "Q83459"
+      ]
+    ],
+    [
+      "Malcom Braida",
+      [
+        "Q1421829"
       ]
     ],
     [
@@ -4212,6 +4849,12 @@
         "Q1022939",
         "Q151907",
         "Q172020"
+      ]
+    ],
+    [
+      "Manuel Rocha",
+      [
+        "Q18640"
       ]
     ],
     [
@@ -4255,6 +4898,16 @@
       ]
     ],
     [
+      "Marcelo Saracchi",
+      [
+        "Q134916"
+      ]
+    ],
+    [
+      "Marcelo Stocco",
+      []
+    ],
+    [
       "Marcelo Tejera",
       [
         "Q134916",
@@ -4269,6 +4922,20 @@
         "Q10308",
         "Q214940",
         "Q79800"
+      ]
+    ],
+    [
+      "Marcelo Urueña",
+      []
+    ],
+    [
+      "Marcelo Weigandt",
+      []
+    ],
+    [
+      "Marco Pellegrino",
+      [
+        "Q151907"
       ]
     ],
     [
@@ -4296,6 +4963,10 @@
         "Q79800",
         "Q910444"
       ]
+    ],
+    [
+      "Marcos Díaz",
+      []
     ],
     [
       "Marcos Mondaini",
@@ -4366,6 +5037,13 @@
       [
         "Q185163",
         "Q214978",
+        "Q79800"
+      ]
+    ],
+    [
+      "Mario Fortunato",
+      [
+        "Q327172",
         "Q79800"
       ]
     ],
@@ -4515,6 +5193,7 @@
     [
       "Matías Nicolás Rodríguez",
       [
+        "Q1457",
         "Q221695",
         "Q499616",
         "Q737753"
@@ -4529,8 +5208,13 @@
       []
     ],
     [
+      "Matías Satas",
+      []
+    ],
+    [
       "Matías Silvestre",
       [
+        "Q1457",
         "Q1543",
         "Q631"
       ]
@@ -4548,9 +5232,14 @@
       []
     ],
     [
+      "Mauricio Benítez",
+      []
+    ],
+    [
       "Mauricio Caranta",
       [
         "Q1022939",
+        "Q1421829",
         "Q318307",
         "Q324589"
       ]
@@ -4653,6 +5342,10 @@
       ]
     ],
     [
+      "Maximiliano Zalazar",
+      []
+    ],
+    [
       "Micaela Cabrera",
       []
     ],
@@ -4687,6 +5380,10 @@
         "Q663400",
         "Q7156"
       ]
+    ],
+    [
+      "Miguel Merentiel",
+      []
     ],
     [
       "Miguel Nicolau",
@@ -4730,6 +5427,16 @@
       ]
     ],
     [
+      "Milton Delgado",
+      []
+    ],
+    [
+      "Milton Giménez",
+      [
+        "Q1022904"
+      ]
+    ],
+    [
       "Milton Viera",
       [
         "Q134916",
@@ -4748,6 +5455,7 @@
       "Nahuel Fioretto",
       [
         "Q1074980",
+        "Q1421829",
         "Q324589",
         "Q327172",
         "Q744555",
@@ -4756,8 +5464,13 @@
       ]
     ],
     [
+      "Nahuel Génez",
+      []
+    ],
+    [
       "Nahuel Molina Lucero",
       [
+        "Q1024338",
         "Q2739",
         "Q2798",
         "Q318307",
@@ -4798,7 +5511,8 @@
       [
         "Q15799",
         "Q631",
-        "Q79800"
+        "Q79800",
+        "Q8749"
       ]
     ],
     [
@@ -4820,6 +5534,15 @@
         "Q692646",
         "Q79800",
         "Q845859"
+      ]
+    ],
+    [
+      "Nicolás Blandi",
+      [
+        "Q207373",
+        "Q218282",
+        "Q220621",
+        "Q221695"
       ]
     ],
     [
@@ -4880,6 +5603,12 @@
       []
     ],
     [
+      "Nicolás Orsini",
+      [
+        "Q59839"
+      ]
+    ],
+    [
       "Nicolás Valentini",
       [
         "Q2052",
@@ -4904,7 +5633,18 @@
       "Nolberto Solano",
       [
         "Q19066",
-        "Q212166"
+        "Q212166",
+        "Q604581"
+      ]
+    ],
+    [
+      "Norberto Briasco",
+      []
+    ],
+    [
+      "Norberto D'Angelo",
+      [
+        "Q324589"
       ]
     ],
     [
@@ -5033,6 +5773,10 @@
       ]
     ],
     [
+      "Orlando Medina",
+      []
+    ],
+    [
       "Orlando Peçanha de Carvalho",
       [
         "Q5014111",
@@ -5042,6 +5786,10 @@
     ],
     [
       "Oscar Blanco",
+      []
+    ],
+    [
+      "Oscar Candia",
       []
     ],
     [
@@ -5115,6 +5863,10 @@
     ],
     [
       "Osvaldo Ferreño",
+      []
+    ],
+    [
+      "Osvaldo Mario Pérez",
       []
     ],
     [
@@ -5243,6 +5995,15 @@
       ]
     ],
     [
+      "Paolo Goltz",
+      [
+        "Q214978",
+        "Q324589",
+        "Q327172",
+        "Q79800"
+      ]
+    ],
+    [
       "Pascual Garrido",
       []
     ],
@@ -5282,8 +6043,13 @@
     [
       "Pedro Iarley",
       [
-        "Q35933"
+        "Q35933",
+        "Q80845"
       ]
+    ],
+    [
+      "Pedro Silva Torrejón",
+      []
     ],
     [
       "Perfecto Rodríguez",
@@ -5307,6 +6073,7 @@
       "Pol Fernández",
       [
         "Q318307",
+        "Q59839",
         "Q80882"
       ]
     ],
@@ -5437,6 +6204,10 @@
       ]
     ],
     [
+      "Renzo Giampaoli",
+      []
+    ],
+    [
       "René Seghini",
       [
         "Q151907",
@@ -5464,6 +6235,10 @@
         "Q218282",
         "Q79800"
       ]
+    ],
+    [
+      "Ricardo Centurión",
+      []
     ],
     [
       "Ricardo David Páez",
@@ -5506,6 +6281,10 @@
       ]
     ],
     [
+      "Ricardo Rentera",
+      []
+    ],
+    [
       "Ricardo Zatelli",
       [
         "Q15799",
@@ -5513,6 +6292,10 @@
         "Q79800",
         "Q80886"
       ]
+    ],
+    [
+      "Richard Tavares",
+      []
     ],
     [
       "Rinaldo Fioramonte Martino",
@@ -5528,7 +6311,8 @@
       "Roberto Abbondanzieri",
       [
         "Q318307",
-        "Q79800"
+        "Q79800",
+        "Q80845"
       ]
     ],
     [
@@ -5600,6 +6384,10 @@
       ]
     ],
     [
+      "Roberto Rogel",
+      []
+    ],
+    [
       "Roberto Rolando",
       [
         "Q214940",
@@ -5643,6 +6431,16 @@
       "Rodolfo Smargiassi",
       [
         "Q18640"
+      ]
+    ],
+    [
+      "Rodrigo Battaglia",
+      [
+        "Q270995",
+        "Q318307",
+        "Q327172",
+        "Q75729",
+        "Q79800"
       ]
     ],
     [
@@ -5690,6 +6488,13 @@
         "Q15799",
         "Q220621",
         "Q79800"
+      ]
+    ],
+    [
+      "Rubén Alberto Díaz",
+      [
+        "Q249612",
+        "Q318307"
       ]
     ],
     [
@@ -5748,6 +6553,10 @@
       []
     ],
     [
+      "Rubén Palacios",
+      []
+    ],
+    [
       "Rubén Pereira",
       [
         "Q134916",
@@ -5765,11 +6574,25 @@
       []
     ],
     [
+      "Salvador Biondi",
+      []
+    ],
+    [
+      "Sandro Guzmán",
+      [
+        "Q215163"
+      ]
+    ],
+    [
       "Santiago Ascacíbar",
       [
         "Q214940",
         "Q79800"
       ]
+    ],
+    [
+      "Santiago Dalmasso",
+      []
     ],
     [
       "Santiago Ramos Mingo",
@@ -5797,11 +6620,24 @@
       []
     ],
     [
+      "Santiago Vergini",
+      [
+        "Q214940",
+        "Q221882",
+        "Q604589",
+        "Q79800"
+      ]
+    ],
+    [
       "Santiago Villafañe",
       [
         "Q2454482",
         "Q80897"
       ]
+    ],
+    [
+      "Saverio Valente",
+      []
     ],
     [
       "Sebastián Battaglia",
@@ -5904,9 +6740,20 @@
     [
       "Sergio Romero",
       [
+        "Q1457",
         "Q220621",
         "Q79800"
       ]
+    ],
+    [
+      "Sergio Saturno",
+      [
+        "Q318307"
+      ]
+    ],
+    [
+      "Sergio Sánchez",
+      []
     ],
     [
       "Sergio Unrein",
@@ -5920,6 +6767,13 @@
         "Q214978",
         "Q221695",
         "Q604589"
+      ]
+    ],
+    [
+      "Severiano Pavón",
+      [
+        "Q80886",
+        "Q8780"
       ]
     ],
     [
@@ -5956,6 +6810,12 @@
       ]
     ],
     [
+      "Silvio Politano",
+      [
+        "Q15799"
+      ]
+    ],
+    [
       "Silvio Rudman",
       [
         "Q214978",
@@ -5965,12 +6825,23 @@
     [
       "Simón Nardin",
       [
-        "Q1022923"
+        "Q1022923",
+        "Q1024338"
       ]
+    ],
+    [
+      "Simón Rivero",
+      []
     ],
     [
       "Sony Norde",
       []
+    ],
+    [
+      "Tomás Belmonte",
+      [
+        "Q324589"
+      ]
     ],
     [
       "Tomás Fernández",
@@ -5982,6 +6853,10 @@
     ],
     [
       "Tomás Pochettino",
+      []
+    ],
+    [
+      "Valentín Barco",
       []
     ],
     [
@@ -6028,6 +6903,7 @@
         "Q1543",
         "Q212166",
         "Q2739",
+        "Q604581",
         "Q631"
       ]
     ],
@@ -6047,6 +6923,12 @@
         "Q79800",
         "Q80886",
         "Q853053"
+      ]
+    ],
+    [
+      "Walter Bou",
+      [
+        "Q18640"
       ]
     ],
     [
@@ -6070,6 +6952,7 @@
         "Q12297",
         "Q1280895",
         "Q318307",
+        "Q59839",
         "Q849823"
       ]
     ],
@@ -6084,6 +6967,13 @@
         "Q212166",
         "Q318307",
         "Q459090"
+      ]
+    ],
+    [
+      "Walter Pico",
+      [
+        "Q215163",
+        "Q249612"
       ]
     ],
     [
@@ -6154,6 +7044,10 @@
       ]
     ],
     [
+      "Álvaro Montero",
+      []
+    ],
+    [
       "Álvaro Rafael González",
       [
         "Q1023532",
@@ -6173,6 +7067,12 @@
       "Ángel Guillermo Hoyos",
       [
         "Q853053"
+      ]
+    ],
+    [
+      "Ángel Laferrara",
+      [
+        "Q214940"
       ]
     ],
     [
@@ -6196,8 +7096,13 @@
       ]
     ],
     [
+      "Érik Bodencer",
+      []
+    ],
+    [
       "Éver Banega",
       [
+        "Q1024338",
         "Q10333",
         "Q221882",
         "Q631",
