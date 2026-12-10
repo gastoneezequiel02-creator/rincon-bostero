@@ -24,7 +24,7 @@ CONSULTA = """SELECT ?p ?pLabel (GROUP_CONCAT(DISTINCT STRAFTER(STR(?c), "entity
   OPTIONAL { ?p p:P54 ?sc . ?sc ps:P54 ?c . ?sc wikibase:rank ?rc . FILTER(?rc != wikibase:DeprecatedRank) }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
 } GROUP BY ?p ?pLabel""" % BOCA
-VERSION = 4  # al cambiar la consulta, se vuelve a bajar sin esperar la semana
+VERSION = 5  # al cambiar la consulta, se vuelve a bajar sin esperar la semana
 
 # A muchos jugadores Wikidata no les tiene cargado Boca (Benedetto, Fabra, Merentiel...). A los de la base de
 # Historia de Boca que no vinieron en la consulta de arriba se los busca por fecha de nacimiento y apellido.
@@ -51,14 +51,14 @@ def _ua() -> str:
 def nombre_corto(etiqueta: str) -> str:
     """'Club Atlético River Plate' → 'River Plate'; 'selección de fútbol de Argentina' → 'Selección Argentina'."""
     t = etiqueta.strip()
-    m = re.match(r"(?i)selecci[oó]n de f[uú]tbol de (.+)$", t)
+    m = re.match(r"(?i)selecci[oó]n de f[uú]tbol del? (.+)$", t)
     if m:
         pais = m.group(1)
         gent = {"Argentina": "Argentina", "Uruguay": "uruguaya", "Paraguay": "paraguaya", "Colombia": "colombiana",
                 "Brasil": "brasileña", "Chile": "chilena", "Perú": "peruana", "Bolivia": "boliviana",
                 "Ecuador": "ecuatoriana", "Venezuela": "venezolana", "México": "mexicana"}.get(pais)
         return f"Selección {gent}" if gent else f"Selección de {pais}"
-    for pref in ("Club Atlético ", "Club Deportivo ", "Club Social y Deportivo ", "Club de Fútbol ", "Asociación Atlética ",
+    for pref in ("Club Atlético ", "Club Deportivo ", "Club Social y Deportivo ", "Club de Fútbol ", "Club de Futbol ", "Asociación Atlética ",
                  "Club de Gimnasia y Esgrima ", "Club Ferro Carril ", "Club "):
         if t.startswith(pref) and len(t) > len(pref) + 3:
             t = t[len(pref):]
