@@ -24,7 +24,7 @@ CONSULTA = """SELECT ?p ?pLabel (GROUP_CONCAT(DISTINCT STRAFTER(STR(?c), "entity
   OPTIONAL { ?p p:P54 ?sc . ?sc ps:P54 ?c . ?sc wikibase:rank ?rc . FILTER(?rc != wikibase:DeprecatedRank) }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
 } GROUP BY ?p ?pLabel""" % BOCA
-VERSION = 3  # al cambiar la consulta, se vuelve a bajar sin esperar la semana
+VERSION = 4  # al cambiar la consulta, se vuelve a bajar sin esperar la semana
 
 # A muchos jugadores Wikidata no les tiene cargado Boca (Benedetto, Fabra, Merentiel...). A los de la base de
 # Historia de Boca que no vinieron en la consulta de arriba se los busca por fecha de nacimiento y apellido.
@@ -36,6 +36,12 @@ CONSULTA_FECHAS = """SELECT ?p (GROUP_CONCAT(DISTINCT ?lab; separator="|") AS ?l
   OPTIONAL { ?p p:P54 ?s . ?s ps:P54 ?c . ?s wikibase:rank ?r . FILTER(?r != wikibase:DeprecatedRank) }
 } GROUP BY ?p ?d"""
 FECHAS_POR_CONSULTA = 50
+
+# A muchos les falta la selección en Wikidata (Benedetto, Tevez...). Las categorías de Wikipedia en inglés
+# "<País> men's international footballers" (jugadores con partidos en la selección mayor) completan ese dato.
+PAISES_EN = {"Argentina": "Argentina", "Uruguay": "Uruguay", "Colombia": "Colombia", "Paraguay": "Paraguay",
+             "Brasil": "Brazil", "Italia": "Italy", "Perú": "Peru", "Chile": "Chile", "Ecuador": "Ecuador",
+             "Bolivia": "Bolivia", "Venezuela": "Venezuela", "México": "Mexico", "España": "Spain"}
 
 
 def _ua() -> str:
@@ -81,9 +87,28 @@ def _sparql(consulta: str) -> list[dict]:
     return datos.get("results", {}).get("bindings", [])
 
 
-def faltantes_de_historia(nombres_wikidata: list[str]) -> list[tuple[str, list[str]]]:
+def internacionales(pais_en: str) -> set[str]:
+    """Los QID de Wikidata de los artículos de la categoría de internacionales de ese país (Wikipedia en inglés)."""
+    qids, cont = set(), {}
+    for _ in range(20):
+        params = {"action": "query", "format": "json", "generator": "categorymembers", "gcmnamespace": "0",
+                  "gcmlimit": "500", "prop": "pageprops", "ppprop": "wikibase_item",
+                  "gcmtitle": f"Category:{pais_en} men's international footballers", **cont}
+        j = json.loads(http_get("https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode(params), intentos=2,
+                                timeout=30, headers={"User-Agent": _ua()}).decode("utf-8"))
+        for p in ((j.get("query") or {}).get("pages") or {}).values():
+            q = (p.get("pageprops") or {}).get("wikibase_item")
+            if q:
+                qids.add(q)
+        cont = j.get("continue") or {}
+        if not cont:
+            break
+    return qids
+
+
+def faltantes_de_historia(nombres_wikidata: list[str]) -> list[list]:
     """Jugadores de Historia de Boca que la consulta principal no trajo, buscados en Wikidata por fecha de
-    nacimiento + apellido. Devuelve [nombre en Wikidata, [clubes]]."""
+    nacimiento + apellido. Devuelve [nombre en Wikidata, [clubes], QID]."""
     import time
     try:
         import jugadores_hdb
@@ -126,7 +151,7 @@ def faltantes_de_historia(nombres_wikidata: list[str]) -> list[tuple[str, list[s
                 if len(cand) == 1:
                     nombre, b = cand[0]
                     clubes = [c for c in (b.get("clubes") or {}).get("value", "").split("|") if c and c != BOCA]
-                    salida.append([nombre, sorted(set(clubes))])
+                    salida.append([nombre, sorted(set(clubes)), b["p"]["value"].rsplit("/", 1)[-1]])
         time.sleep(1)
     log(f"Wikidata: {len(salida)} jugadores de Historia de Boca sumados por fecha de nacimiento "
         f"(de {sum(len(v) for v in buscar.values())} que faltaban)")
@@ -152,10 +177,10 @@ def actualizar(forzar: bool = False) -> bool:
         if not nombre or re.fullmatch(r"Q\d+", nombre):
             continue
         clubes = sorted({c for c in (b.get("clubes") or {}).get("value", "").split("|") if c and c != BOCA})
-        jugadores.append([nombre, clubes])
-    vistos = {n for n, _ in jugadores}
-    jugadores += [x for x in faltantes_de_historia([n for n, _ in jugadores]) if x[0] not in vistos]
-    for _, clubes in jugadores:
+        jugadores.append([nombre, clubes, (b.get("p") or {}).get("value", "").rsplit("/", 1)[-1]])
+    vistos = {x[0] for x in jugadores}
+    jugadores += [x for x in faltantes_de_historia([x[0] for x in jugadores]) if x[0] not in vistos]
+    for _, clubes, _q in jugadores:
         for c in clubes:
             cuenta[c] = cuenta.get(c, 0) + 1
     if len(jugadores) < max(300, int(len(previo.get("jugadores") or []) * 0.9)):  # algo salió mal: no piso una copia buena
@@ -174,15 +199,31 @@ def actualizar(forzar: bool = False) -> bool:
         for q, ent in ents.items():
             lab = (ent.get("labels") or {})
             etiquetas[q] = (lab.get("es") or lab.get("en") or {}).get("value", "")
-    clubes = {}
+    clubes, selecciones = {}, {}
     for q in utiles:
         et = etiquetas.get(q, "")
         if not et or re.search(r"(?i)sub-?\d|olímpic|juvenil|reserva|femenin|B$", et):
             continue
         clubes[q] = {"nombre": nombre_corto(et), "jugadores": cuenta[q]}
+        m = re.match(r"(?i)selecci[oó]n de f[uú]tbol del? (.+)$", et.strip())
+        if m and m.group(1) in PAISES_EN:
+            selecciones[q] = PAISES_EN[m.group(1)]
+    for q, pais in selecciones.items():
+        try:
+            miembros = internacionales(pais)
+        except Exception as e:
+            log(f"Wikipedia: no pude leer los internacionales de {pais} ({e})")
+            continue
+        sumados = 0
+        for x in jugadores:
+            if x[2] in miembros and q not in x[1]:
+                x[1] = sorted(x[1] + [q])
+                sumados += 1
+        clubes[q]["jugadores"] += sumados
+        log(f"Wikipedia: {sumados} jugadores de Boca sumados a {clubes[q]['nombre']}")
     salida = {"_fuente": "Wikidata (CC0). Jugadores con «miembro del equipo deportivo: Club Atlético Boca Juniors».",
               "consultado": ahora().isoformat(), "version": VERSION, "clubes": clubes,
-              "jugadores": [[n, [c for c in cs if c in clubes]] for n, cs in sorted(jugadores)]}
+              "jugadores": [[n, [c for c in cs if c in clubes]] for n, cs, _q in sorted(jugadores)]}
     guardar_json(ARCHIVO, salida)
     log(f"Wikidata: {len(jugadores)} jugadores de Boca, {len(clubes)} clubes para la grilla")
     return True
