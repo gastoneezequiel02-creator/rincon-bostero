@@ -1,0 +1,33 @@
+{
+  "id": "3db42ac95fa2",
+  "titulo": "Triunfo agónico de Boca ante Gimnasia",
+  "bajada": "El Xeneize se quedó con una victoria ajustada en el último suspiro frente al Lobo gracias a un tanto sobre el cierre.",
+  "cuerpo": [
+    "Boca Juniors logró imponerse ante Gimnasia y Esgrima La Plata en un partido que se definió sobre la hora. El equipo luchó hasta el final para conseguir los tres puntos en casa.",
+    "El único gol del encuentro llegó en el último minuto de juego. Enner Valencia fue el encargado de romper el cero y desatar la alegría en todo el Mundo Boca.",
+    "Fue un partido cerrado donde la insistencia del Xeneize terminó dando sus frutos sobre el silbatazo final. Con este resultado, el equipo logra sumar de a tres en una jornada muy disputada."
+  ],
+  "categoria": "Partido",
+  "estado": "confirmado",
+  "etiquetas": [
+    "Boca Juniors",
+    "Gimnasia",
+    "Enner Valencia",
+    "Liga Profesional"
+  ],
+  "protagonistas": [
+    "Enner Valencia"
+  ],
+  "fuentes": [
+    {
+      "nombre": "懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95N0kyQ19pM2hOUHQ5bUJFZEFLbTNaamtsdDNmNWwtYVpLZzJzYmx3ZU93VUljcERZcG5PMmZGOVRHcmxSNUdwTHQzX0xvYWFLODN3?oc=5",
+      "titular": "Boca Juniors vs Gimnasia La Plata (1-0): Gol de último minuto de Enner Valencia define el partido"
+    }
+  ],
+  "origen": "rss",
+  "fecha": "2026-12-13T03:52:55-03:00",
+  "slug": "triunfo-agonico-de-boca-ante-gimnasia",
+  "imagen": "img/archivo/enner-valencia-cote-d-ivoire-v-ecuador-14-june-202-41c0b1.jpg",
+  "imagen_credito": "Foto de archivo: Bryan Berlin / Wikimedia Commons (CC BY-SA 4.0)"
+}
