@@ -495,7 +495,7 @@
         ]
       }
     ],
-    "actualizado": "2026-12-18T16:17-03:00"
+    "actualizado": "2026-12-18T17:04-03:00"
   },
   "arg.copa_lpf": {
     "slug": "arg.copa_lpf",
@@ -961,12 +961,12 @@
         ]
       }
     ],
-    "actualizado": "2026-12-18T16:17-03:00"
+    "actualizado": "2026-12-18T17:04-03:00"
   },
   "conmebol.libertadores": {
     "slug": "conmebol.libertadores",
     "nombre": "Copa Libertadores",
-    "temporada": "2026 CONMEBOL Libertadores",
+    "temporada": "2027 CONMEBOL Libertadores",
     "grupos": [
       {
         "nombre": "Grupo A",
@@ -1527,7 +1527,7 @@
         ]
       }
     ],
-    "actualizado": "2026-12-18T16:17-03:00"
+    "actualizado": "2026-12-18T17:04-03:00"
   },
   "fifa.cwc": {
     "slug": "fifa.cwc",
@@ -2119,6 +2119,6 @@
         ]
       }
     ],
-    "actualizado": "2026-12-18T16:17-03:00"
+    "actualizado": "2026-12-18T17:04-03:00"
   }
 }
