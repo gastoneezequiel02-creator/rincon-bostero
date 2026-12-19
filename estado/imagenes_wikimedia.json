@@ -2992,10 +2992,11 @@
     }
   },
   "bombonera": {
-    "fecha": "2026-11-18T22:41:26.158456-03:00",
+    "fecha": "2026-12-19T10:22:24.637796-03:00",
     "archivos": [
       "20170807 La Bombonera - Estadio Alberto Jacinto Armando.jpg",
       "Boca Junior stadium.JPG",
+      "Boca Juniors (2424273685).jpg",
       "Boca Juniors stadı La Bombonera giriş 2018.jpg",
       "Bombonera 01.jpg",
       "Estadio Alberto J. Armando field night view.jpg",
@@ -3003,6 +3004,7 @@
       "Estadio Boca Juniors desde las vías.jpg",
       "Estadio de Boca Juniors.jpg",
       "Estrellas de La Bombonera, Buenos Aires ARG.jpg",
+      "Estádio do Boca Jurniors - panoramio.jpg",
       "LA BOMBONERA 1.jpg",
       "La Bombonera (4390601627).jpg",
       "La Bombonera - 2006 (238772908).jpg",
@@ -3012,23 +3014,18 @@
       "La Bombonera - 2012 (8336738589).jpg",
       "La Bombonera - 2013 (12118446894).jpg",
       "La Bombonera - 2013 (12118717106).jpg",
-      "La Bombonera - Buenos Aires - Argentina.jpg",
       "La Bombonera - panoramica.jpg",
       "La Bombonera 2.jpg",
       "La Bombonera1.jpg",
       "La Bombonera2.jpg",
       "La Bombonera3.jpg",
+      "La Bonbonera, Boca Juniors (2501894609).jpg",
+      "La Bonbonera, Boca Juniors (2502778380).jpg",
       "La bombonera vista campo.jpg",
-      "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 01.jpg",
-      "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 02.jpg",
-      "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 03.jpg",
-      "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 04.jpg",
-      "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 05.jpg",
-      "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 06.jpg",
+      "March in front of the Estadio Alberto J. Armando.jpg",
+      "Platea de La Bombonera.jpg",
+      "Terrace of the Bombonera in Buenos Aires.jpg",
       "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 08.jpg",
-      "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 09.jpg",
-      "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 10.jpg",
-      "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 11.jpg",
       "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 12.jpg"
     ],
     "info": {
@@ -3045,6 +3042,13 @@
         "alto": 2592,
         "autor": "Helge Høifødt",
         "licencia": "CC BY-SA 3.0"
+      },
+      "Boca Juniors (2424273685).jpg": {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Boca_Juniors_%282424273685%29.jpg/960px-Boca_Juniors_%282424273685%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 2956,
+        "alto": 678,
+        "autor": "John Seb Barber from Leeds, UK",
+        "licencia": "CC BY 2.0"
       },
       "Boca Juniors stadı La Bombonera giriş 2018.jpg": {
         "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Boca_Juniors_stad%C4%B1_La_Bombonera_giri%C5%9F_2018.jpg/960px-Boca_Juniors_stad%C4%B1_La_Bombonera_giri%C5%9F_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3094,6 +3098,13 @@
         "alto": 1944,
         "autor": "Stefano Vigorelli",
         "licencia": "CC BY-SA 4.0"
+      },
+      "Estádio do Boca Jurniors - panoramio.jpg": {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Est%C3%A1dio_do_Boca_Jurniors_-_panoramio.jpg/960px-Est%C3%A1dio_do_Boca_Jurniors_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 2048,
+        "alto": 1536,
+        "autor": "Paulo JC Nogueira",
+        "licencia": "CC BY-SA 3.0"
       },
       "LA BOMBONERA 1.jpg": {
         "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/LA_BOMBONERA_1.jpg/960px-LA_BOMBONERA_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3158,13 +3169,6 @@
         "autor": "Wir Weltenbummler",
         "licencia": "CC BY-SA 2.0"
       },
-      "La Bombonera - Buenos Aires - Argentina.jpg": {
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/La_Bombonera_-_Buenos_Aires_-_Argentina.jpg/960px-La_Bombonera_-_Buenos_Aires_-_Argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "ancho": 3045,
-        "alto": 2202,
-        "autor": "Diego Delso",
-        "licencia": "CC BY-SA 3.0"
-      },
       "La Bombonera - panoramica.jpg": {
         "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/La_Bombonera_-_panoramica.jpg/960px-La_Bombonera_-_panoramica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "ancho": 3854,
@@ -3200,6 +3204,20 @@
         "autor": "Raffael Paranhos",
         "licencia": "CC BY-SA 4.0"
       },
+      "La Bonbonera, Boca Juniors (2501894609).jpg": {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/La_Bonbonera%2C_Boca_Juniors_%282501894609%29.jpg/960px-La_Bonbonera%2C_Boca_Juniors_%282501894609%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 3456,
+        "alto": 2304,
+        "autor": "Steven Newton",
+        "licencia": "CC BY 2.0"
+      },
+      "La Bonbonera, Boca Juniors (2502778380).jpg": {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/La_Bonbonera%2C_Boca_Juniors_%282502778380%29.jpg/960px-La_Bonbonera%2C_Boca_Juniors_%282502778380%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 9884,
+        "alto": 1888,
+        "autor": "Steven Newton",
+        "licencia": "CC BY 2.0"
+      },
       "La bombonera vista campo.jpg": {
         "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/La_bombonera_vista_campo.jpg/960px-La_bombonera_vista_campo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "ancho": 4960,
@@ -3207,71 +3225,29 @@
         "autor": "i_aoquadrado",
         "licencia": "CC BY-SA 2.0"
       },
-      "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 01.jpg": {
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_01.jpg/960px-Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "ancho": 8064,
-        "alto": 4536,
-        "autor": "ProtoplasmaKid",
+      "March in front of the Estadio Alberto J. Armando.jpg": {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/March_in_front_of_the_Estadio_Alberto_J._Armando.jpg/960px-March_in_front_of_the_Estadio_Alberto_J._Armando.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 5749,
+        "alto": 4190,
+        "autor": "Ministerio de Cultura de la Nación",
+        "licencia": "CC BY-SA 2.0"
+      },
+      "Platea de La Bombonera.jpg": {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Platea_de_La_Bombonera.jpg/960px-Platea_de_La_Bombonera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 5184,
+        "alto": 3456,
+        "autor": "Lucila Guede",
         "licencia": "CC BY-SA 4.0"
       },
-      "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 02.jpg": {
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_02.jpg/960px-Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "ancho": 8064,
-        "alto": 4536,
-        "autor": "ProtoplasmaKid",
-        "licencia": "CC BY-SA 4.0"
-      },
-      "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 03.jpg": {
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_03.jpg/960px-Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "ancho": 8064,
-        "alto": 4536,
-        "autor": "ProtoplasmaKid",
-        "licencia": "CC BY-SA 4.0"
-      },
-      "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 04.jpg": {
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_04.jpg/960px-Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "ancho": 7149,
-        "alto": 4021,
-        "autor": "ProtoplasmaKid",
-        "licencia": "CC BY-SA 4.0"
-      },
-      "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 05.jpg": {
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_05.jpg/960px-Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "ancho": 8064,
-        "alto": 4536,
-        "autor": "ProtoplasmaKid",
-        "licencia": "CC BY-SA 4.0"
-      },
-      "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 06.jpg": {
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_06.jpg/960px-Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "ancho": 8064,
-        "alto": 4536,
-        "autor": "ProtoplasmaKid",
-        "licencia": "CC BY-SA 4.0"
+      "Terrace of the Bombonera in Buenos Aires.jpg": {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Terrace_of_the_Bombonera_in_Buenos_Aires.jpg/960px-Terrace_of_the_Bombonera_in_Buenos_Aires.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1280,
+        "alto": 960,
+        "autor": "Mefistofe",
+        "licencia": "CC BY-SA 3.0"
       },
       "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 08.jpg": {
         "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_08.jpg/960px-Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "ancho": 8064,
-        "alto": 4536,
-        "autor": "ProtoplasmaKid",
-        "licencia": "CC BY-SA 4.0"
-      },
-      "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 09.jpg": {
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_09.jpg/960px-Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "ancho": 8064,
-        "alto": 4536,
-        "autor": "ProtoplasmaKid",
-        "licencia": "CC BY-SA 4.0"
-      },
-      "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 10.jpg": {
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_10.jpg/960px-Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "ancho": 7198,
-        "alto": 4049,
-        "autor": "ProtoplasmaKid",
-        "licencia": "CC BY-SA 4.0"
-      },
-      "Vista aérea del Estadio Alberto J. Armando \"La Bombonera\" 11.jpg": {
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_11.jpg/960px-Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "ancho": 8064,
         "alto": 4536,
         "autor": "ProtoplasmaKid",
