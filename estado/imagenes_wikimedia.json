@@ -1774,7 +1774,7 @@
     },
     "basquet femenino": {
       "archivo": null,
-      "buscado": "2026-11-28T22:30:27.911039-03:00"
+      "buscado": "2026-12-20T11:59:40.631499-03:00"
     },
     "nelson insfran": {
       "archivo": null,
@@ -2307,6 +2307,10 @@
     "deportivo madryn": {
       "archivo": null,
       "buscado": "2026-12-20T05:39:53.846894-03:00"
+    },
+    "torneo apertura": {
+      "archivo": null,
+      "buscado": "2026-12-20T11:59:40.958619-03:00"
     }
   },
   "archivos": {
