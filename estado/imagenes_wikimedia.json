@@ -693,8 +693,8 @@
       "buscado": "2026-11-19T09:50:11.438005-03:00"
     },
     "santiago ascacibar": {
-      "archivo": null,
-      "buscado": "2026-11-19T10:36:45.481562-03:00"
+      "archivo": "Santiago ascacibar.jpg",
+      "buscado": "2026-12-21T20:51:12.394172-03:00"
     },
     "alberto marcico": {
       "archivo": "Marcico ferro c oeste.jpg",
@@ -3021,6 +3021,10 @@
     "Mauro Zarate at Auronzo.JPG": {
       "imagen": "img/archivo/mauro-zarate-at-auronzo-aaea1b.jpg",
       "credito": "Foto de archivo: Mario Rossi / Wikimedia Commons (Public domain)"
+    },
+    "Santiago ascacibar.jpg": {
+      "imagen": "img/archivo/santiago-ascacibar-7121c1.jpg",
+      "credito": "Foto de archivo: Jeollo von https://www.vfb-exklusiv.de / Wikimedia Commons (CC BY 3.0)"
     }
   },
   "bombonera": {
