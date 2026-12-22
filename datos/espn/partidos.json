@@ -32103,6 +32103,211 @@
     "resultado": "P"
   },
   {
+    "id": "401950245",
+    "fecha": "2027-01-20T17:00:00-03:00",
+    "hora_a_confirmar": true,
+    "competencia": "Copa Argentina",
+    "competencia_slug": "arg.copa",
+    "instancia": "",
+    "temporada": 2027,
+    "estado": "programado",
+    "detalle": "TBD",
+    "estadio": "",
+    "ciudad": "",
+    "condicion": "L",
+    "local": {
+      "id": "5",
+      "nombre": "Boca Juniors",
+      "corto": "Boca ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+      "goles": null,
+      "penales": null
+    },
+    "visitante": {
+      "id": "131652",
+      "nombre": "Sportivo Atenas",
+      "corto": "Atenas",
+      "escudo": "",
+      "goles": null,
+      "penales": null
+    },
+    "rival": {
+      "id": "131652",
+      "nombre": "Sportivo Atenas",
+      "corto": "Atenas",
+      "escudo": ""
+    },
+    "goles_boca": null,
+    "goles_rival": null,
+    "penales_boca": null,
+    "penales_rival": null,
+    "resultado": null
+  },
+  {
+    "id": "401949773",
+    "fecha": "2027-01-24T17:00:00-03:00",
+    "hora_a_confirmar": true,
+    "competencia": "Liga Profesional",
+    "competencia_slug": "arg.1",
+    "instancia": "",
+    "temporada": 2027,
+    "estado": "programado",
+    "detalle": "TBD",
+    "estadio": "",
+    "ciudad": "",
+    "condicion": "V",
+    "local": {
+      "id": "8",
+      "nombre": "Estudiantes de La Plata",
+      "corto": "Estudiantes",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/8.png",
+      "goles": null,
+      "penales": null
+    },
+    "visitante": {
+      "id": "5",
+      "nombre": "Boca Juniors",
+      "corto": "Boca ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+      "goles": null,
+      "penales": null
+    },
+    "rival": {
+      "id": "8",
+      "nombre": "Estudiantes de La Plata",
+      "corto": "Estudiantes",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/8.png"
+    },
+    "goles_boca": null,
+    "goles_rival": null,
+    "penales_boca": null,
+    "penales_rival": null,
+    "resultado": null
+  },
+  {
+    "id": "401949763",
+    "fecha": "2027-01-31T17:00:00-03:00",
+    "hora_a_confirmar": true,
+    "competencia": "Liga Profesional",
+    "competencia_slug": "arg.1",
+    "instancia": "",
+    "temporada": 2027,
+    "estado": "programado",
+    "detalle": "TBD",
+    "estadio": "",
+    "ciudad": "",
+    "condicion": "L",
+    "local": {
+      "id": "5",
+      "nombre": "Boca Juniors",
+      "corto": "Boca ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+      "goles": null,
+      "penales": null
+    },
+    "visitante": {
+      "id": "19",
+      "nombre": "Talleres (Córdoba)",
+      "corto": "Talleres ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/19.png",
+      "goles": null,
+      "penales": null
+    },
+    "rival": {
+      "id": "19",
+      "nombre": "Talleres (Córdoba)",
+      "corto": "Talleres ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/19.png"
+    },
+    "goles_boca": null,
+    "goles_rival": null,
+    "penales_boca": null,
+    "penales_rival": null,
+    "resultado": null
+  },
+  {
+    "id": "401949776",
+    "fecha": "2027-02-07T17:00:00-03:00",
+    "hora_a_confirmar": true,
+    "competencia": "Liga Profesional",
+    "competencia_slug": "arg.1",
+    "instancia": "",
+    "temporada": 2027,
+    "estado": "programado",
+    "detalle": "TBD",
+    "estadio": "",
+    "ciudad": "",
+    "condicion": "L",
+    "local": {
+      "id": "5",
+      "nombre": "Boca Juniors",
+      "corto": "Boca ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+      "goles": null,
+      "penales": null
+    },
+    "visitante": {
+      "id": "18",
+      "nombre": "San Lorenzo",
+      "corto": "San Lorenzo ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/18.png",
+      "goles": null,
+      "penales": null
+    },
+    "rival": {
+      "id": "18",
+      "nombre": "San Lorenzo",
+      "corto": "San Lorenzo ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/18.png"
+    },
+    "goles_boca": null,
+    "goles_rival": null,
+    "penales_boca": null,
+    "penales_rival": null,
+    "resultado": null
+  },
+  {
+    "id": "401949807",
+    "fecha": "2027-02-14T17:00:00-03:00",
+    "hora_a_confirmar": true,
+    "competencia": "Liga Profesional",
+    "competencia_slug": "arg.1",
+    "instancia": "",
+    "temporada": 2027,
+    "estado": "programado",
+    "detalle": "TBD",
+    "estadio": "",
+    "ciudad": "",
+    "condicion": "V",
+    "local": {
+      "id": "10060",
+      "nombre": "Barracas Central",
+      "corto": "Barracas",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/10060.png",
+      "goles": null,
+      "penales": null
+    },
+    "visitante": {
+      "id": "5",
+      "nombre": "Boca Juniors",
+      "corto": "Boca ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+      "goles": null,
+      "penales": null
+    },
+    "rival": {
+      "id": "10060",
+      "nombre": "Barracas Central",
+      "corto": "Barracas",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/10060.png"
+    },
+    "goles_boca": null,
+    "goles_rival": null,
+    "penales_boca": null,
+    "penales_rival": null,
+    "resultado": null
+  },
+  {
     "id": "401936498",
     "fecha": "2027-02-17T17:00:00-03:00",
     "hora_a_confirmar": true,
@@ -32144,6 +32349,47 @@
     "resultado": null
   },
   {
+    "id": "401950029",
+    "fecha": "2027-02-21T17:00:00-03:00",
+    "hora_a_confirmar": true,
+    "competencia": "Liga Profesional",
+    "competencia_slug": "arg.1",
+    "instancia": "",
+    "temporada": 2027,
+    "estado": "programado",
+    "detalle": "TBD",
+    "estadio": "",
+    "ciudad": "",
+    "condicion": "V",
+    "local": {
+      "id": "10158",
+      "nombre": "Sarmiento (Junín)",
+      "corto": "Sarmiento (J)",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/10158.png",
+      "goles": null,
+      "penales": null
+    },
+    "visitante": {
+      "id": "5",
+      "nombre": "Boca Juniors",
+      "corto": "Boca ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+      "goles": null,
+      "penales": null
+    },
+    "rival": {
+      "id": "10158",
+      "nombre": "Sarmiento (Junín)",
+      "corto": "Sarmiento (J)",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/10158.png"
+    },
+    "goles_boca": null,
+    "goles_rival": null,
+    "penales_boca": null,
+    "penales_rival": null,
+    "resultado": null
+  },
+  {
     "id": "401936480",
     "fecha": "2027-02-24T17:00:00-03:00",
     "hora_a_confirmar": true,
@@ -32177,6 +32423,416 @@
       "nombre": "Palmeiras",
       "corto": "Palmeiras",
       "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png"
+    },
+    "goles_boca": null,
+    "goles_rival": null,
+    "penales_boca": null,
+    "penales_rival": null,
+    "resultado": null
+  },
+  {
+    "id": "401949855",
+    "fecha": "2027-02-28T17:00:00-03:00",
+    "hora_a_confirmar": true,
+    "competencia": "Liga Profesional",
+    "competencia_slug": "arg.1",
+    "instancia": "",
+    "temporada": 2027,
+    "estado": "programado",
+    "detalle": "TBD",
+    "estadio": "",
+    "ciudad": "",
+    "condicion": "L",
+    "local": {
+      "id": "5",
+      "nombre": "Boca Juniors",
+      "corto": "Boca ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+      "goles": null,
+      "penales": null
+    },
+    "visitante": {
+      "id": "9785",
+      "nombre": "Atlético Tucumán",
+      "corto": "Atl Tucumán",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/9785.png",
+      "goles": null,
+      "penales": null
+    },
+    "rival": {
+      "id": "9785",
+      "nombre": "Atlético Tucumán",
+      "corto": "Atl Tucumán",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/9785.png"
+    },
+    "goles_boca": null,
+    "goles_rival": null,
+    "penales_boca": null,
+    "penales_rival": null,
+    "resultado": null
+  },
+  {
+    "id": "401949829",
+    "fecha": "2027-03-07T17:00:00-03:00",
+    "hora_a_confirmar": true,
+    "competencia": "Liga Profesional",
+    "competencia_slug": "arg.1",
+    "instancia": "",
+    "temporada": 2027,
+    "estado": "programado",
+    "detalle": "TBD",
+    "estadio": "",
+    "ciudad": "",
+    "condicion": "L",
+    "local": {
+      "id": "5",
+      "nombre": "Boca Juniors",
+      "corto": "Boca ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+      "goles": null,
+      "penales": null
+    },
+    "visitante": {
+      "id": "14",
+      "nombre": "Newell's Old Boys",
+      "corto": "Newell's",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/14.png",
+      "goles": null,
+      "penales": null
+    },
+    "rival": {
+      "id": "14",
+      "nombre": "Newell's Old Boys",
+      "corto": "Newell's",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/14.png"
+    },
+    "goles_boca": null,
+    "goles_rival": null,
+    "penales_boca": null,
+    "penales_rival": null,
+    "resultado": null
+  },
+  {
+    "id": "401949849",
+    "fecha": "2027-03-14T15:00:00-03:00",
+    "hora_a_confirmar": true,
+    "competencia": "Liga Profesional",
+    "competencia_slug": "arg.1",
+    "instancia": "",
+    "temporada": 2027,
+    "estado": "programado",
+    "detalle": "TBD",
+    "estadio": "",
+    "ciudad": "",
+    "condicion": "V",
+    "local": {
+      "id": "12",
+      "nombre": "Lanús",
+      "corto": "Lanús ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/12.png",
+      "goles": null,
+      "penales": null
+    },
+    "visitante": {
+      "id": "5",
+      "nombre": "Boca Juniors",
+      "corto": "Boca ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+      "goles": null,
+      "penales": null
+    },
+    "rival": {
+      "id": "12",
+      "nombre": "Lanús",
+      "corto": "Lanús ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/12.png"
+    },
+    "goles_boca": null,
+    "goles_rival": null,
+    "penales_boca": null,
+    "penales_rival": null,
+    "resultado": null
+  },
+  {
+    "id": "401949794",
+    "fecha": "2027-03-21T15:00:00-03:00",
+    "hora_a_confirmar": true,
+    "competencia": "Liga Profesional",
+    "competencia_slug": "arg.1",
+    "instancia": "",
+    "temporada": 2027,
+    "estado": "programado",
+    "detalle": "TBD",
+    "estadio": "",
+    "ciudad": "",
+    "condicion": "V",
+    "local": {
+      "id": "2975",
+      "nombre": "Instituto (Córdoba)",
+      "corto": "Instituto",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2975.png",
+      "goles": null,
+      "penales": null
+    },
+    "visitante": {
+      "id": "5",
+      "nombre": "Boca Juniors",
+      "corto": "Boca ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+      "goles": null,
+      "penales": null
+    },
+    "rival": {
+      "id": "2975",
+      "nombre": "Instituto (Córdoba)",
+      "corto": "Instituto",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2975.png"
+    },
+    "goles_boca": null,
+    "goles_rival": null,
+    "penales_boca": null,
+    "penales_rival": null,
+    "resultado": null
+  },
+  {
+    "id": "401949803",
+    "fecha": "2027-04-04T15:00:00-03:00",
+    "hora_a_confirmar": true,
+    "competencia": "Liga Profesional",
+    "competencia_slug": "arg.1",
+    "instancia": "",
+    "temporada": 2027,
+    "estado": "programado",
+    "detalle": "TBD",
+    "estadio": "",
+    "ciudad": "",
+    "condicion": "L",
+    "local": {
+      "id": "5",
+      "nombre": "Boca Juniors",
+      "corto": "Boca ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+      "goles": null,
+      "penales": null
+    },
+    "visitante": {
+      "id": "16",
+      "nombre": "River Plate",
+      "corto": "River Plate",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
+      "goles": null,
+      "penales": null
+    },
+    "rival": {
+      "id": "16",
+      "nombre": "River Plate",
+      "corto": "River Plate",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png"
+    },
+    "goles_boca": null,
+    "goles_rival": null,
+    "penales_boca": null,
+    "penales_rival": null,
+    "resultado": null
+  },
+  {
+    "id": "401950042",
+    "fecha": "2027-04-11T15:00:00-03:00",
+    "hora_a_confirmar": true,
+    "competencia": "Liga Profesional",
+    "competencia_slug": "arg.1",
+    "instancia": "",
+    "temporada": 2027,
+    "estado": "programado",
+    "detalle": "TBD",
+    "estadio": "",
+    "ciudad": "",
+    "condicion": "L",
+    "local": {
+      "id": "5",
+      "nombre": "Boca Juniors",
+      "corto": "Boca ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+      "goles": null,
+      "penales": null
+    },
+    "visitante": {
+      "id": "11",
+      "nombre": "Independiente",
+      "corto": "Independiente",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/11.png",
+      "goles": null,
+      "penales": null
+    },
+    "rival": {
+      "id": "11",
+      "nombre": "Independiente",
+      "corto": "Independiente",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/11.png"
+    },
+    "goles_boca": null,
+    "goles_rival": null,
+    "penales_boca": null,
+    "penales_rival": null,
+    "resultado": null
+  },
+  {
+    "id": "401949873",
+    "fecha": "2027-04-18T15:00:00-03:00",
+    "hora_a_confirmar": true,
+    "competencia": "Liga Profesional",
+    "competencia_slug": "arg.1",
+    "instancia": "",
+    "temporada": 2027,
+    "estado": "programado",
+    "detalle": "TBD",
+    "estadio": "",
+    "ciudad": "",
+    "condicion": "V",
+    "local": {
+      "id": "7764",
+      "nombre": "Platense",
+      "corto": "Platense",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/7764.png",
+      "goles": null,
+      "penales": null
+    },
+    "visitante": {
+      "id": "5",
+      "nombre": "Boca Juniors",
+      "corto": "Boca ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+      "goles": null,
+      "penales": null
+    },
+    "rival": {
+      "id": "7764",
+      "nombre": "Platense",
+      "corto": "Platense",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/7764.png"
+    },
+    "goles_boca": null,
+    "goles_rival": null,
+    "penales_boca": null,
+    "penales_rival": null,
+    "resultado": null
+  },
+  {
+    "id": "401950085",
+    "fecha": "2027-04-25T15:00:00-03:00",
+    "hora_a_confirmar": true,
+    "competencia": "Liga Profesional",
+    "competencia_slug": "arg.1",
+    "instancia": "",
+    "temporada": 2027,
+    "estado": "programado",
+    "detalle": "TBD",
+    "estadio": "",
+    "ciudad": "",
+    "condicion": "L",
+    "local": {
+      "id": "5",
+      "nombre": "Boca Juniors",
+      "corto": "Boca ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+      "goles": null,
+      "penales": null
+    },
+    "visitante": {
+      "id": "21",
+      "nombre": "Vélez Sarsfield",
+      "corto": "Vélez ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/21.png",
+      "goles": null,
+      "penales": null
+    },
+    "rival": {
+      "id": "21",
+      "nombre": "Vélez Sarsfield",
+      "corto": "Vélez ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/21.png"
+    },
+    "goles_boca": null,
+    "goles_rival": null,
+    "penales_boca": null,
+    "penales_rival": null,
+    "resultado": null
+  },
+  {
+    "id": "401950096",
+    "fecha": "2027-05-02T15:00:00-03:00",
+    "hora_a_confirmar": true,
+    "competencia": "Liga Profesional",
+    "competencia_slug": "arg.1",
+    "instancia": "",
+    "temporada": 2027,
+    "estado": "programado",
+    "detalle": "TBD",
+    "estadio": "",
+    "ciudad": "",
+    "condicion": "V",
+    "local": {
+      "id": "9744",
+      "nombre": "Independiente Rivadavia",
+      "corto": "Ind. Rivadavia",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/9744.png",
+      "goles": null,
+      "penales": null
+    },
+    "visitante": {
+      "id": "5",
+      "nombre": "Boca Juniors",
+      "corto": "Boca ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+      "goles": null,
+      "penales": null
+    },
+    "rival": {
+      "id": "9744",
+      "nombre": "Independiente Rivadavia",
+      "corto": "Ind. Rivadavia",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/9744.png"
+    },
+    "goles_boca": null,
+    "goles_rival": null,
+    "penales_boca": null,
+    "penales_rival": null,
+    "resultado": null
+  },
+  {
+    "id": "401949877",
+    "fecha": "2027-05-09T15:00:00-03:00",
+    "hora_a_confirmar": true,
+    "competencia": "Liga Profesional",
+    "competencia_slug": "arg.1",
+    "instancia": "",
+    "temporada": 2027,
+    "estado": "programado",
+    "detalle": "TBD",
+    "estadio": "",
+    "ciudad": "",
+    "condicion": "L",
+    "local": {
+      "id": "5",
+      "nombre": "Boca Juniors",
+      "corto": "Boca ",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+      "goles": null,
+      "penales": null
+    },
+    "visitante": {
+      "id": "18260",
+      "nombre": "Deportivo Madryn",
+      "corto": "Dep. Madryn",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/18260.png",
+      "goles": null,
+      "penales": null
+    },
+    "rival": {
+      "id": "18260",
+      "nombre": "Deportivo Madryn",
+      "corto": "Dep. Madryn",
+      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/18260.png"
     },
     "goles_boca": null,
     "goles_rival": null,
