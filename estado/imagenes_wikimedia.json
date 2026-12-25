@@ -10,7 +10,7 @@
     },
     "atletico mineiro": {
       "archivo": null,
-      "buscado": "2026-11-18T22:41:26.860082-03:00"
+      "buscado": "2026-12-24T21:01:34.988806-03:00"
     },
     "recopa sudamericana": {
       "archivo": null,
@@ -3049,6 +3049,10 @@
     "Estádio do Boca Jurniors - panoramio.jpg": {
       "imagen": "img/archivo/estadio-do-boca-jurniors-panoramio-431cf7.jpg",
       "credito": "Foto de archivo: Paulo JC Nogueira / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    "La Bonbonera, Boca Juniors (2502778380).jpg": {
+      "imagen": "img/archivo/la-bonbonera-boca-juniors-2502778380-20fe64.jpg",
+      "credito": "Foto de archivo: Steven Newton / Wikimedia Commons (CC BY 2.0)"
     }
   },
   "bombonera": {
