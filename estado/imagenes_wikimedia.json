@@ -2006,7 +2006,7 @@
     },
     "lucas blondel": {
       "archivo": null,
-      "buscado": "2026-12-07T15:26:28.166913-03:00"
+      "buscado": "2026-12-29T21:01:22.665633-03:00"
     },
     "gimnasia lp": {
       "archivo": null,
@@ -2379,6 +2379,14 @@
     "la roca johnson": {
       "archivo": null,
       "buscado": "2026-12-29T00:13:26.223009-03:00"
+    },
+    "lucas janson": {
+      "archivo": null,
+      "buscado": "2026-12-29T21:01:23.130347-03:00"
+    },
+    "alexis mac allister": {
+      "archivo": "Alexis Mac Allister Argentina v Spain 19 July 2026-162 (cropped).jpg",
+      "buscado": "2026-12-29T21:01:23.962509-03:00"
     }
   },
   "archivos": {
@@ -3109,6 +3117,10 @@
     "Boca Juniors (2424273685).jpg": {
       "imagen": "img/archivo/boca-juniors-2424273685-111058.jpg",
       "credito": "Foto de archivo: John Seb Barber from Leeds, UK / Wikimedia Commons (CC BY 2.0)"
+    },
+    "Alexis Mac Allister Argentina v Spain 19 July 2026-162 (cropped).jpg": {
+      "imagen": "img/archivo/alexis-mac-allister-argentina-v-spain-19-july-2026-fa1c61.jpg",
+      "credito": "Foto de archivo: Bryan Berlin / Wikimedia Commons (CC BY-SA 4.0)"
     }
   },
   "bombonera": {

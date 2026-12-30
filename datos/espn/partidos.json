@@ -32317,8 +32317,8 @@
     "temporada": 2027,
     "estado": "programado",
     "detalle": "2/18 - 7:30 PM EST",
-    "estadio": "Alberto José Armando (La Bombonera)",
-    "ciudad": "Buenos Aires",
+    "estadio": "",
+    "ciudad": "",
     "condicion": "L",
     "local": {
       "id": "5",
