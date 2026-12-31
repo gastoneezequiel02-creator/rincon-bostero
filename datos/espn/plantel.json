@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T22:14-03:00",
+  "actualizado": "2026-12-31T05:00-03:00",
   "jugadores": [
     {
       "nombre": "Javier García",
@@ -296,15 +296,6 @@
       "pos_abrev": "F",
       "edad": 37,
       "nacionalidad": "Ecuador",
-      "foto": ""
-    },
-    {
-      "nombre": "Ángel Romero",
-      "numero": "29",
-      "posicion": "Forward",
-      "pos_abrev": "F",
-      "edad": 34,
-      "nacionalidad": "Paraguay",
       "foto": ""
     },
     {
