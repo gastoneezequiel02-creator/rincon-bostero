@@ -487,5 +487,59 @@
       "gc": 20,
       "pts": 27
     }
+  },
+  "2027": {
+    "arg.1": {
+      "competencia": "Liga Profesional",
+      "grupo": "Grupo A",
+      "equipos": 30,
+      "pos": 6,
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+    },
+    "arg.copa_lpf": {
+      "competencia": "Copa de la Liga",
+      "grupo": "Grupo B",
+      "equipos": 14,
+      "pos": 4,
+      "pj": 14,
+      "g": 7,
+      "e": 4,
+      "p": 3,
+      "gf": 20,
+      "gc": 12,
+      "pts": 25
+    },
+    "conmebol.libertadores": {
+      "competencia": "Copa Libertadores",
+      "grupo": "Grupo D",
+      "equipos": 4,
+      "pos": 3,
+      "pj": 6,
+      "g": 2,
+      "e": 1,
+      "p": 3,
+      "gf": 6,
+      "gc": 5,
+      "pts": 7
+    },
+    "fifa.cwc": {
+      "competencia": "Mundial de Clubes",
+      "grupo": "Grupo C",
+      "equipos": 4,
+      "pos": 3,
+      "pj": 3,
+      "g": 0,
+      "e": 2,
+      "p": 1,
+      "gf": 4,
+      "gc": 5,
+      "pts": 2
+    }
   }
 }
