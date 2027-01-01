@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T19:03-03:00",
+  "actualizado": "2026-12-31T23:45-03:00",
   "jugadores": [
     {
       "nombre": "Javier García",
@@ -25,6 +25,15 @@
       "posicion": "Goalkeeper",
       "pos_abrev": "G",
       "edad": 38,
+      "nacionalidad": "Argentina",
+      "foto": ""
+    },
+    {
+      "nombre": "Agustín Lastra",
+      "numero": "",
+      "posicion": "Goalkeeper",
+      "pos_abrev": "G",
+      "edad": 25,
       "nacionalidad": "Argentina",
       "foto": ""
     },
@@ -56,6 +65,15 @@
       "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/189952.png"
     },
     {
+      "nombre": "Lucas Blondel",
+      "numero": "",
+      "posicion": "Defender",
+      "pos_abrev": "D",
+      "edad": 30,
+      "nacionalidad": "Switzerland",
+      "foto": ""
+    },
+    {
       "nombre": "Ayrton Costa",
       "numero": "32",
       "posicion": "Defender",
@@ -83,6 +101,24 @@
       "foto": ""
     },
     {
+      "nombre": "Renzo Giampaoli",
+      "numero": "",
+      "posicion": "Defender",
+      "pos_abrev": "D",
+      "edad": 26,
+      "nacionalidad": "Argentina",
+      "foto": ""
+    },
+    {
+      "nombre": "Balthazar Bernardi",
+      "numero": "",
+      "posicion": "Defender",
+      "pos_abrev": "D",
+      "edad": 25,
+      "nacionalidad": "Argentina",
+      "foto": ""
+    },
+    {
       "nombre": "Leandro Lozano",
       "numero": "17",
       "posicion": "Defender",
@@ -106,6 +142,15 @@
       "posicion": "Defender",
       "pos_abrev": "D",
       "edad": 20,
+      "nacionalidad": "Argentina",
+      "foto": ""
+    },
+    {
+      "nombre": "Mateo Mendia",
+      "numero": "",
+      "posicion": "Defender",
+      "pos_abrev": "D",
+      "edad": 22,
       "nacionalidad": "Argentina",
       "foto": ""
     },
@@ -227,11 +272,56 @@
       "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/286516.png"
     },
     {
+      "nombre": "Simón Rivero",
+      "numero": "",
+      "posicion": "Midfielder",
+      "pos_abrev": "M",
+      "edad": 23,
+      "nacionalidad": "Argentina",
+      "foto": ""
+    },
+    {
+      "nombre": "Jabes Saralegui",
+      "numero": "",
+      "posicion": "Midfielder",
+      "pos_abrev": "M",
+      "edad": 23,
+      "nacionalidad": "Argentina",
+      "foto": ""
+    },
+    {
+      "nombre": "Román Rodríguez",
+      "numero": "",
+      "posicion": "Midfielder",
+      "pos_abrev": "M",
+      "edad": 23,
+      "nacionalidad": "Argentina",
+      "foto": ""
+    },
+    {
+      "nombre": "Julián Ceballos",
+      "numero": "",
+      "posicion": "Midfielder",
+      "pos_abrev": "M",
+      "edad": 22,
+      "nacionalidad": "Argentina",
+      "foto": ""
+    },
+    {
       "nombre": "Milton Delgado",
       "numero": "18",
       "posicion": "Midfielder",
       "pos_abrev": "M",
       "edad": 21,
+      "nacionalidad": "Argentina",
+      "foto": ""
+    },
+    {
+      "nombre": "Santiago Dalmasso",
+      "numero": "",
+      "posicion": "Midfielder",
+      "pos_abrev": "M",
+      "edad": 22,
       "nacionalidad": "Argentina",
       "foto": ""
     },
@@ -281,6 +371,15 @@
       "foto": ""
     },
     {
+      "nombre": "Javier Morales",
+      "numero": "",
+      "posicion": "Forward",
+      "pos_abrev": "F",
+      "edad": 23,
+      "nacionalidad": "Argentina",
+      "foto": ""
+    },
+    {
       "nombre": "Sebastián Villa",
       "numero": "22",
       "posicion": "Forward",
@@ -296,6 +395,15 @@
       "pos_abrev": "F",
       "edad": 37,
       "nacionalidad": "Ecuador",
+      "foto": ""
+    },
+    {
+      "nombre": "Norberto Briasco",
+      "numero": "",
+      "posicion": "Forward",
+      "pos_abrev": "F",
+      "edad": 30,
+      "nacionalidad": "Armenia",
       "foto": ""
     },
     {
@@ -317,11 +425,56 @@
       "foto": ""
     },
     {
+      "nombre": "Agustín Obando",
+      "numero": "",
+      "posicion": "Forward",
+      "pos_abrev": "F",
+      "edad": 26,
+      "nacionalidad": "Argentina",
+      "foto": ""
+    },
+    {
+      "nombre": "Maximiliano Zalazar",
+      "numero": "",
+      "posicion": "Forward",
+      "pos_abrev": "F",
+      "edad": 25,
+      "nacionalidad": "Argentina",
+      "foto": ""
+    },
+    {
+      "nombre": "Brian Aguirre",
+      "numero": "",
+      "posicion": "Forward",
+      "pos_abrev": "F",
+      "edad": 23,
+      "nacionalidad": "Argentina",
+      "foto": ""
+    },
+    {
       "nombre": "Milton Gimenez",
       "numero": "9",
       "posicion": "Forward",
       "pos_abrev": "F",
       "edad": 30,
+      "nacionalidad": "Argentina",
+      "foto": ""
+    },
+    {
+      "nombre": "Julian Carrasco",
+      "numero": "",
+      "posicion": "Forward",
+      "pos_abrev": "F",
+      "edad": 24,
+      "nacionalidad": "Argentina",
+      "foto": ""
+    },
+    {
+      "nombre": "Valentino Simoni",
+      "numero": "",
+      "posicion": "Forward",
+      "pos_abrev": "F",
+      "edad": 22,
       "nacionalidad": "Argentina",
       "foto": ""
     },
