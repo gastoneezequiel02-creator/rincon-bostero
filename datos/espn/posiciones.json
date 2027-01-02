@@ -490,7 +490,7 @@
         ]
       }
     ],
-    "actualizado": "2027-01-02T10:09-03:00"
+    "actualizado": "2027-01-02T15:57-03:00"
   },
   "arg.copa_lpf": {
     "slug": "arg.copa_lpf",
@@ -956,7 +956,7 @@
         ]
       }
     ],
-    "actualizado": "2027-01-02T10:09-03:00"
+    "actualizado": "2027-01-02T15:57-03:00"
   },
   "conmebol.libertadores": {
     "slug": "conmebol.libertadores",
@@ -1522,7 +1522,7 @@
         ]
       }
     ],
-    "actualizado": "2027-01-02T10:09-03:00"
+    "actualizado": "2027-01-02T15:57-03:00"
   },
   "fifa.cwc": {
     "slug": "fifa.cwc",
@@ -2114,6 +2114,6 @@
         ]
       }
     ],
-    "actualizado": "2027-01-02T10:09-03:00"
+    "actualizado": "2027-01-02T15:57-03:00"
   }
 }
